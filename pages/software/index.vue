@@ -123,70 +123,26 @@
                 <div class="container">
                     <div class="logo">
                         <img
-                                data-src="/img/software/zkbiosecurityV5000.png"
+                                data-src="/img/software/zkbiosecurity.png"
                                 class="lazyload"
-                                alt=""
+                                alt="ZKBio CVAccess"
                             />
                     </div>
 
                     <div class="content">
-                        <div class="contentHead">
-                            <p>
-                            <h4> Update Alert </h4>
-                                Version V5000 4.1.1 Replaces V3.1.1 (Size : 1.19 GB)
-                            </p>
-                        </div>
                         <div class="wrapper">
                             <p>
-                                <b>ZKBioSecurity V5000 4.1.1 :</b> ZKBioSecurity is the
-                                ultimate “All-in-One” web-based security platform
-                                developed by ZKTeco. It contains multiple integrated
-                                modules: access control, time & attendance, consumption
-                                management, elevator control, visitor management,
-                                parking, guard patrol, entrance control, FaceKiosk, and
-                                intelligent facial recognition camera management,
-                                video(VMS), mask, and temperature detection module and
-                                other smart sub-systems. All of the sub-systems support
-                                both single-unit deployment and multi-module.
+                                <b>ZKBio CVAccess :</b> ZKBio CVAccess is a lightweight
+                                web-based security platform that utilizes hybrid biometric
+                                technology and computer vision technology.
                             </p>
-                        </div>
-                        <div class="footer">
-                            <div>
-                                <button
-                                    class="ps-btn"
-                                    @click.prevent="
-                                        download(
-                                            ZKBioSecurityV5000.manual
-                                        )
-                                    "
-                                >
-                                    User Manual
-                                </button>
-                                
-                                <button
-                                    class="ps-btn"
-                                    @click.prevent="
-                                        download(
-                                            ZKBioSecurityV5000.download
-                                        )
-                                    "
-                                >
-                                    V5000 4.1.1
-                                </button>
-
-                                <button
-                                    class="ps-btn"
-                                    @click.prevent="
-                                        download(
-                                            ZKBioSecurityV5000.download43
-                                        )
-                                    "
-                                >
-                                    V5000 4.1.3
-                                </button>
-                                
-                            </div>
-
+                            <p>
+                                It is designed to support most ZKTeco Hardware and offers
+                                a wide range of features to meet the management needs of
+                                small to medium-sized businesses: Personnel Management,
+                                Access Control, Time & Attendance, Smart Video
+                                Surveillance, System Management.
+                            </p>
                         </div>
                     </div>
                     
@@ -259,15 +215,15 @@
                         <div class="contentHead">
                             <p>
                             <h4> Update Alert </h4>
-                            Version 8 now available.
+                            Version 9 now available.
                             </p>
                         </div>
                         <div class="wrapper">
                             <p>
-                                <b>BioTime 8 :</b> a powerful web-based time and attendance management software 
+                                <b>BioTime 9 :</b> a powerful web-based time and attendance management software
                                 that provides a stable connection to ZKTeco’s standalone push communication devices by 
                                 Ethernet/Wi-Fi/GPRS/3G and working as a private cloud to offer employee self-service by 
-                                mobile application and web browser. BioTime 8.0 comes with an intuitive 
+                                mobile application and web browser. BioTime 9.0 comes with an intuitive
                                 user interface that is able to manage timetable, shift and schedule and can 
                                 easily generate attendance report.
                             </p>
@@ -450,12 +406,6 @@ export default {
                 manual:"https://storage.googleapis.com/zkteco_website_bucket/ZK_Bio_Security_v5000_user_manual_8302bd30d7/ZK_Bio_Security_v5000_user_manual_8302bd30d7.pdf",
                 download: "https://zkteco-india-official-website.s3.ap-south-1.amazonaws.com/files/20230427/India_ZKBio%20CVSecurity%205.3.1_R_x64.rar",
             },
-            ZKBioSecurityV5000:{
-                manual:"https://storage.googleapis.com/zkteco_website_bucket/ZK_Bio_Security_v5000_user_manual_8302bd30d7/ZK_Bio_Security_v5000_user_manual_8302bd30d7.pdf",
-                download: "https://zkteco.co.za/softwarenew/standalone/V5000_4.1.1_R_2021-11-04_x64.zip",
-                download43: "https://zkteco-india-official-website.s3.ap-south-1.amazonaws.com/files/20230329/Overseas_ZKBioSecurity_V5000_4.1.3_R.exe",
-            },
-
             ZKBioHLM:{
                 manual:"https://storage.googleapis.com/zkteco_website_bucket/ZK_Bio_HLMS_User_Manual_V1_0_20210208_d65557c994/ZK_Bio_HLMS_User_Manual_V1_0_20210208_d65557c994.pdf",
                 download: "https://zkteco.co.za/softwarenew/standalone/ZKBioHLMS_x64_2021-06-10-1352.zip"
