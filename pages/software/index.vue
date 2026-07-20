@@ -66,30 +66,33 @@
                 </div>
                 <!-- End -->
 
-                <div class="container">
+                <div class="container cvaccess-section">
                     <div class="logo">
                         <img
-                                data-src="/img/software/ZKBioCVSecurity.png"
+                                data-src="/img/software/ZKBioCVAccess.png"
                                 class="lazyload"
-                                alt=""
+                                alt="ZKBio CVAccess"
                             />
                     </div>
                     <div class="content">
                         <div class="contentHead">
                             <p>
                             <h4> New Software  </h4>
-                            ZKBio CVSecurity.
+                            ZKBio CVAccess.
                             </p>
                         </div>
                         <div class="wrapper">
                             <p>
-                                
-                                ZKBio CVSecurity is a web-based access control software that uses hybrid biometric and computer 
-                                vision technology. It offers various modules for comprehensive security solutions for various 
-                                settings.
-                                
-                                If you currently hold a ZKBioSecurity V5000 3.0.0 Licence we will do a free migration to ZKBio CVSecurity. 
-                                If your version is under 3.0.0, there will be a migration fee.
+                                <b>ZKBio CVAccess :</b> ZKBio CVAccess is a lightweight
+                                web-based security platform that utilizes hybrid biometric
+                                technology and computer vision technology.
+                            </p>
+                            <p>
+                                It is designed to support most ZKTeco Hardware and offers
+                                a wide range of features to meet the management needs of
+                                small to medium-sized businesses: Personnel Management,
+                                Access Control, Time & Attendance, Smart Video
+                                Surveillance, System Management.
                             </p>
                         </div>
                         <div class="footer">
@@ -115,34 +118,6 @@
                                     ">Download(V5.3.1)</button>
                             </div>
 
-                        </div>
-                    </div>
-                    
-                </div>
-
-                <div class="container">
-                    <div class="logo">
-                        <img
-                                data-src="/img/software/zkbiosecurity.png"
-                                class="lazyload"
-                                alt="ZKBio CVAccess"
-                            />
-                    </div>
-
-                    <div class="content">
-                        <div class="wrapper">
-                            <p>
-                                <b>ZKBio CVAccess :</b> ZKBio CVAccess is a lightweight
-                                web-based security platform that utilizes hybrid biometric
-                                technology and computer vision technology.
-                            </p>
-                            <p>
-                                It is designed to support most ZKTeco Hardware and offers
-                                a wide range of features to meet the management needs of
-                                small to medium-sized businesses: Personnel Management,
-                                Access Control, Time & Attendance, Smart Video
-                                Surveillance, System Management.
-                            </p>
                         </div>
                     </div>
                     
@@ -237,12 +212,12 @@
                                         )
                                     ">User Manual</button>
 
-                                <button class="ps-btn"
+                                <!-- <button class="ps-btn"
                                     @click.prevent="
                                         download(
                                             BioTime8.download07
                                         )
-                                    "> Download(V8.0.7)</button >
+                                    "> Download(V8.0.7)</button > -->
 
                                 <!--button>App User Manual</button-->
                                 <button class="ps-btn"
@@ -250,7 +225,7 @@
                                         download(
                                             BioTime8.download
                                         )
-                                    "> Download(V8.0.8)</button>
+                                    "> Download(V9.0.6)</button>
                                     
                                 
                                 
@@ -413,7 +388,7 @@ export default {
 
             BioTime8:{
                 manual: "https://storage.googleapis.com/zkteco_website_bucket/Bio_Time_8_0_user_manual_b74ea3f371/Bio_Time_8_0_user_manual_b74ea3f371.pdf",
-                download: "https://storage.googleapis.com/zkteco_website_bucket/ZK_Bio_Time8_0_8_20221205_15972_d838e9b89d/ZK_Bio_Time8_0_8_20221205_15972_d838e9b89d.exe",
+                download: "https://storage.googleapis.com/zkteco_website_bucket/ZK_Bio_Time_9_0_6_Build_20260514_22132_6d692c23f1/ZK_Bio_Time_9_0_6_Build_20260514_22132_6d692c23f1.exe",
                 download07: "https://storage.googleapis.com/zkteco_website_bucket/ZK_Bio_Time_9ce1d6e41f/ZK_Bio_Time_9ce1d6e41f.zip"
             },
 
@@ -605,6 +580,16 @@ $startWithImage : 1.3fr 3fr;
     .wrapper_001{
         .container{
             @include switchContent($startWithImage)
+        }
+
+        .cvaccess-section {
+            align-items: center;
+
+            .logo {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
         }
 
         .containerStartWithImage{
