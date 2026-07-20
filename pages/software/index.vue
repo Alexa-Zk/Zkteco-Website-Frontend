@@ -108,7 +108,7 @@
                                         download(
                                             ZKAccess35.download
                                         ) 
-                                    ">Download(V5.0.0)</button>
+                                    ">Download(V6.8.0)</button>
 
                                     <button class="ps-btn"
                                     @click.prevent="
@@ -404,7 +404,7 @@ export default {
 
             ZKAccess35:{
                 manual:"https://zkteco.co.za/downloads/brochures/zkbio_cvsecurity_brochure.pdf",
-                download: "https://zkteco.co.za/downloads/software/zkbio_cv_security_5.3.0.zip"
+                download: "https://storage.googleapis.com/zkteco_website_bucket/Overseas_ZKBio%20CVSecurity%206.8.0_R_x64_20....exe"
             },
 
             ZKTecoParking:{
