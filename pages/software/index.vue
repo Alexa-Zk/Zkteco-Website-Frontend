@@ -124,6 +124,95 @@
                 </div>
 
                 <div class="container">
+                    <div class="logo">
+                        <img
+                                data-src="/img/zkbiocv-security.jpeg"
+                                class="lazyload"
+                                alt="ZKBio CVSecurity"
+                            />
+                    </div>
+                    <div class="content">
+                        <div class="contentHead">
+                            <p>
+                            <h4> New Software  </h4>
+                            ZKBio CVSecurity.
+                            </p>
+                        </div>
+                        <div class="wrapper">
+                            <p>
+                                <b>ZKBio CVSecurity :</b> ZKBio CVSecurity delivers
+                                a web-based security platform which integrates
+                                biometric authentication and advanced computer
+                                vision technology seamlessly. ZKBio CVSecurity
+                                enables organizations of all sizes to transform
+                                their physical security infrastructure while
+                                streamlining daily operations.
+                            </p>
+                        </div>
+                        <div class="footer">
+                            <div>
+                                <button class="ps-btn"
+                                    @click.prevent="
+                                        download(
+                                            ZKAccess35.download
+                                        )
+                                    ">Download(V6.8.0)</button>
+
+                                    <!-- <button class="ps-btn"
+                                    @click.prevent="
+                                        download(
+                                            ZKBioCVSecurityV531.download
+                                        )
+                                    ">Download(V5.3.1)</button> -->
+                            </div>
+
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="container">
+                    <div class="logo">
+                        <img
+                                data-src="/img/biotime-africa.jpeg"
+                                class="lazyload"
+                                alt="BioTime Africa"
+                            />
+                    </div>
+                    <div class="content">
+                        <div class="contentHead">
+                            <p>
+                            <h4> Cloud Attendance </h4>
+                            BioTime Africa.
+                            </p>
+                        </div>
+                        <div class="wrapper">
+                            <p>
+                                <b>BioTime Africa :</b> BioTime Africa is a smart
+                                cloud-based attendance management system that allows
+                                for efficient and safe data and information
+                                administration. The system provides cutting-edge
+                                features for running a successful business and
+                                enables you to connect with your peers in the most
+                                efficient manner possible.
+                            </p>
+                        </div>
+                        <div class="footer">
+                            <div>
+                                <a
+                                    class="ps-btn"
+                                    href="https://www.zkteco-wa.com/biotime.africa"
+                                    target="_blank"
+                                    rel="noopener"
+                                >TRY FOR FREE</a>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="container">
 
                     <div class="logo">
                         <img
@@ -495,8 +584,9 @@ $startWithImage : 1.3fr 3fr;
             div{
                 display: flex;
                 margin-top: 2em;
-                
-                button{
+
+                button,
+                a.ps-btn{
                     padding: .6em 2.4em;
                     background-color: #7cbd27;
                     font-size: 1.1em;
@@ -504,6 +594,8 @@ $startWithImage : 1.3fr 3fr;
                     border-radius: 50px;
                     color:#fff;
                     margin-right: 3em;
+                    text-align: center;
+                    text-decoration: none;
                 }
             }
         }
@@ -535,6 +627,9 @@ $startWithImage : 1.3fr 3fr;
                 gap: 1em;
                 button{
                     background-color: #dff0d8;
+                }
+                a.ps-btn{
+                    margin-right: 0;
                 }
             }
         }
