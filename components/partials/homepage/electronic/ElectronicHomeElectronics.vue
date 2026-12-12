@@ -7,32 +7,32 @@
                 <h3>Home Electronics</h3>
                 <ul class="ps-section__links">
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Smart
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             TV LED
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             TVs
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Air Conditions
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Sony Speakers
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Panasonic Refrigerators
                         </nuxt-link>
                     </li>

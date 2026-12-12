@@ -11,12 +11,12 @@
                 <div class="header__right">
                     <ul class="header__top-links">
                         <li>
-                            <nuxt-link to="/vendor/store-list">
+                            <nuxt-link :to="localePath('/vendor/store-list')">
                                 Store Location
                             </nuxt-link>
                         </li>
                         <li>
-                            <nuxt-link to="/page/blank">
+                            <nuxt-link :to="localePath('/page/blank')">
                                 Track Your Order
                             </nuxt-link>
                         </li>
@@ -33,7 +33,7 @@
         <div class="header__content">
             <div class="container">
                 <div class="header__content-left">
-                    <nuxt-link to="/home/market-place-2" class="ps-logo">
+                    <nuxt-link :to="localePath('/home/market-place-2')" class="ps-logo">
                         <img src="~/static/img/logo.png" alt="martfury" />
                     </nuxt-link>
                     <div class="menu--product-categories">
@@ -49,25 +49,25 @@
                 <div class="header__content-center">
                     <search-header />
                     <p>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             iphone x
                         </nuxt-link>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             virtual
                         </nuxt-link>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             apple
                         </nuxt-link>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             wireless
                         </nuxt-link>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             simple chair
                         </nuxt-link>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             classic watch
                         </nuxt-link>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             macbook
                         </nuxt-link>
                     </p>
@@ -81,7 +81,7 @@
             <div class="container">
                 <ul class="menu menu--market-2">
                     <li v-for="menuItem in menuMarket2" :key="menuItem.text">
-                        <nuxt-link :to="menuItem.url">
+                        <nuxt-link :to="localePath(menuItem.url)">
                             <i class="{menuItem.icon}"></i>
                             {{ menuItem.text }}
                         </nuxt-link>

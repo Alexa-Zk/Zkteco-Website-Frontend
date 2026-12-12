@@ -53,7 +53,7 @@
                                                 </span>
                                             </div>
                                             <nuxt-link
-                                                to="/store/account/edit-address"
+                                                :to="localePath('/store/account/edit-address')"
                                             >
                                                 <a>Edit</a>
                                             </nuxt-link>
@@ -93,7 +93,7 @@
                                                 </span>
                                             </div>
                                             <nuxt-link
-                                                to="/store/account/edit-shipping"
+                                                :to="localePath('/store/account/edit-shipping')"
                                             >
                                                 <a>Edit</a>
                                             </nuxt-link>

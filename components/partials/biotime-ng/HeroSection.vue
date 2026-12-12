@@ -92,7 +92,7 @@ export default {
             newTab2.location.href = url;
         },
         toRequestQuote() {
-            this.$router.push('/biotime.africa/pricing');
+            this.$router.push(this.localePath('/biotime.africa/pricing'));
             /* this.$router.push('/biotime-africa#btc-contact'); */
         }
     }

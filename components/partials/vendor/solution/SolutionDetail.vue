@@ -221,7 +221,7 @@ export default {
                 link.click();
                 document.body.removeChild(link);
             } else {
-                this.$router.push('/auth/login');
+                this.$router.push(this.localePath('/auth/login'));
             }
         }
     }

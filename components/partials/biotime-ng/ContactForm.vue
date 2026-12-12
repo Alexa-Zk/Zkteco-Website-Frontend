@@ -325,7 +325,7 @@
 
                                 <a
                                     target="_blank"
-                                    href="/website/page/privacy-policy"
+                                    :href="localePath('/website/page/privacy-policy')"
                                     @click.stop
                                 >
                                     Privacy Policy

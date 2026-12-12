@@ -6,7 +6,7 @@
                 <div class="ps-form--account">
                     <ul class="ps-tab-list">
                         <li class="active">
-                            <nuxt-link to="/auth/login">
+                            <nuxt-link :to="localePath('/auth/login')">
                                 Reset password
                             </nuxt-link>
                         </li>
@@ -109,7 +109,7 @@ export default {
     mounted() {
         this.resetCode =
             this.$route.query.code == undefined || this.$route.query.code == ''
-                ? this.$router.push('/product')
+                ? this.$router.push(this.localePath('/product'))
                 : this.$route.query.code;
     },
 
@@ -128,7 +128,7 @@ export default {
                 );
                 if (response) {
                     this.loading = false;
-                    this.$router.push('/auth/login');
+                    this.$router.push(this.localePath('/auth/login'));
                 } else {
                     this.loading = false;
                     this.error_alert = response.error.message;

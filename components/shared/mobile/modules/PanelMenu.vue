@@ -27,7 +27,7 @@
                         <template v-slot:activator>
                             <v-list-item-content>
                                 <nuxt-link
-                                    :to="menuItem.url"
+                                    :to="localePath(menuItem.url)"
                                     @click="handleClosePanel"
                                 >
                                     {{ menuItem.text }}
@@ -40,7 +40,7 @@
                         <template v-slot:activator>
                             <v-list-item-content>
                                 <nuxt-link
-                                    :to="menuItem.url"
+                                    :to="localePath(menuItem.url)"
                                     @click="handleClosePanel"
                                 >
                                     {{ menuItem.text }}
@@ -53,7 +53,7 @@
                                     <template v-slot:activator>
                                         <v-list-item-content>
                                             <nuxt-link
-                                                :to="menuItem.url"
+                                                :to="localePath(menuItem.url)"
                                                 @click="handleClosePanel"
                                             >
                                                 {{ megaItem.heading }}
@@ -70,7 +70,7 @@
                     <v-list-item v-else>
                         <v-list-item-content>
                             <nuxt-link
-                                :to="menuItem.url"
+                                :to="localePath(menuItem.url)"
                                 @click="handleClosePanel"
                             >
                                 {{ menuItem.text }}

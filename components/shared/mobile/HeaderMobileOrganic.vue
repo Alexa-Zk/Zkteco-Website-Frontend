@@ -7,12 +7,12 @@
             <div class="header__right">
                 <ul class="navigation__extra">
                     <li>
-                        <nuxt-link to="/vendor/become-a-vendor">
+                        <nuxt-link :to="localePath('/vendor/become-a-vendor')">
                             Sell on Martfury
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/account/order-tracking">
+                        <nuxt-link :to="localePath('/account/order-tracking')">
                             Tract your order
                         </nuxt-link>
                     </li>
@@ -21,7 +21,7 @@
         </div>
         <div class="navigation--mobile">
             <div class="navigation__left">
-                <nuxt-link to="/" class="ps-logo">
+                <nuxt-link :to="localePath('/')" class="ps-logo">
                     <img src="~/static/img/logo-organic.png" alt="martfury" />
                 </nuxt-link>
             </div>

@@ -7,27 +7,27 @@
             </h3>
             <ul>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Furniture
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Home Decor
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Cookware
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Utensil & Gadget
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Garden Tools
                     </nuxt-link>
                 </li>
@@ -38,7 +38,7 @@
                 <div class="ps-carousel" v-swiper:mySwiper="swiperOption">
                     <div class="swiper-wrapper">
                         <div class="swiper-slide">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <img
                                     src="~/static/img/promotions/home-5/electronic-1.jpg"
                                     alt="martfury"
@@ -46,7 +46,7 @@
                             </nuxt-link>
                         </div>
                         <div class="swiper-slide">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <img
                                     src="~/static/img/promotions/home-5/electronic-2.jpg"
                                     alt="martfury"

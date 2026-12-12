@@ -7,32 +7,32 @@
                 <h3>Computers & Technology</h3>
                 <ul class="ps-section__links">
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Laptop
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Desktop PC
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Smartphone
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Mainboards
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             PC Gaming
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Accessories
                         </nuxt-link>
                     </li>

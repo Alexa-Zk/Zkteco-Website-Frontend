@@ -1,7 +1,7 @@
 <template lang="html">
     <div class="ps-product">
         <div class="ps-product__thumbnail">
-            <nuxt-link :to="`/product/${product.slug}/`">
+            <nuxt-link :to="localePath(`/product/${product.slug}/`)">
                 <img
                     :src="product.images[0].url"
                     alt="martfury"
@@ -23,12 +23,12 @@
             </ul>
         </div>
         <div class="ps-product__container">
-            <nuxt-link :to="`/website/shop/catgories-product/${product.product_category ? product.product_category.id : 0}`" class="ps-product__vendor">
+            <nuxt-link :to="localePath(`/website/shop/catgories-product/${product.product_category ? product.product_category.id : 0}`)" class="ps-product__vendor">
                 {{ product.product_category ? product.product_category.name : 'NILL'}}
             </nuxt-link>
             <div class="ps-product__content">
                 <nuxt-link
-                    :to="`/product/${product.slug}/`"
+                    :to="localePath(`/product/${product.slug}/`)"
                     class="ps-product__title"
                 >
                     {{ product.name }}
@@ -38,7 +38,7 @@
             <div class="ps-product__content hover">
                 
                 <p class="ps-product__price sale">
-                    <nuxt-link :to="`/product/${product.slug}/`">
+                    <nuxt-link :to="localePath(`/product/${product.slug}/`)">
                         <a class="ps-product__title">Learn More</a>
                     </nuxt-link>
                 </p>
@@ -94,7 +94,7 @@ export default {
     }),
     methods: {
        handleAddToCart () {
-           this.$router.push('/store/shop')
+           this.$router.push(this.localePath('/store/shop'))
        }
     }
 };

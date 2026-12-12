@@ -5,7 +5,7 @@
                 <div class="ps-carousel" v-swiper:mySwiper="swiperOption">
                     <div class="swiper-wrapper">
                         <div class="swiper-slide">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <img
                                     src="~/static/img/slider/home-4/1.jpg"
                                     alt="martfury"
@@ -13,7 +13,7 @@
                             </nuxt-link>
                         </div>
                         <div class="swiper-slide">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <img
                                     src="~/static/img/slider/home-4/2.jpg"
                                     alt="martfury"
@@ -21,7 +21,7 @@
                             </nuxt-link>
                         </div>
                         <div class="swiper-slide">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <img
                                     src="~/static/img/slider/home-4/3.jpg"
                                     alt="martfury"
@@ -44,7 +44,7 @@
                 </div>
             </div>
             <div class="ps-section__right">
-                <nuxt-link to="/shop">
+                <nuxt-link :to="localePath('/shop')">
                     <a class="ps-collection">
                         <img
                             src="~/static/img/slider/home-4/left.jpg"

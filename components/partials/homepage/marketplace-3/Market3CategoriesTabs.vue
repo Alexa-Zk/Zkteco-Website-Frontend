@@ -30,7 +30,7 @@
                     <v-tab-item v-for="item in tabItems" :key="item.text">
                         <div class="ps-block__item">
                             <nuxt-link
-                                to="/shop"
+                                :to="localePath('/shop')"
                                 v-for="item in trendingCategories"
                                 :key="item.text"
                             >

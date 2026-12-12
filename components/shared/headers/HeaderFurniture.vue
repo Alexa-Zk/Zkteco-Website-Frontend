@@ -3,7 +3,7 @@
         <div class="header__top">
             <div class="container">
                 <div class="header__left">
-                    <nuxt-link to="/home/furniture" class="ps-logo">
+                    <nuxt-link :to="localePath('/home/furniture')" class="ps-logo">
                         <img
                             src="~/static/img/logo-furniture.png"
                             alt="martfury"
@@ -35,12 +35,12 @@
                 <div class="navigation__right">
                     <ul class="navigation__extra">
                         <li>
-                            <nuxt-link to="/page/blank">
+                            <nuxt-link :to="localePath('/page/blank')">
                                 Sell on Martfury
                             </nuxt-link>
                         </li>
                         <li>
-                            <nuxt-link to="/page/blank">
+                            <nuxt-link :to="localePath('/page/blank')">
                                 Tract your order
                             </nuxt-link>
                         </li>

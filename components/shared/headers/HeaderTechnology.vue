@@ -14,12 +14,12 @@
                 <div class="header__right">
                     <ul class="header__top-links">
                         <li>
-                            <nuxt-link to="/vendor/store-list">
+                            <nuxt-link :to="localePath('/vendor/store-list')">
                                 Store Location
                             </nuxt-link>
                         </li>
                         <li>
-                            <nuxt-link to="/page/blank">
+                            <nuxt-link :to="localePath('/page/blank')">
                                 Track Your Order
                             </nuxt-link>
                         </li>
@@ -36,7 +36,7 @@
         <div class="header__content">
             <div class="container">
                 <div class="header__content-left">
-                    <nuxt-link to="/home/technology" class="ps-logo">
+                    <nuxt-link :to="localePath('/home/technology')" class="ps-logo">
                         <img
                             src="~/static/img/logo-technology.png"
                             alt="martfury"
@@ -63,7 +63,7 @@
             <div class="container">
                 <ul class="menu menu--technology">
                     <li v-for="menuItem in menuTechnology" :key="menuItem.text">
-                        <nuxt-link to="menuItem.url">
+                        <nuxt-link :to="localePath(menuItem.url)">
                             <i class="{menuItem.icon}"></i>
                             {{ menuItem.text }}
                         </nuxt-link>

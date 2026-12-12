@@ -16,12 +16,12 @@
                 <menu-default />
                 <ul class="navigation__extra">
                     <!-- <li>
-                        <nuxt-link to="/vendor/become-a-vendor">
+                        <nuxt-link :to="localePath('/vendor/become-a-vendor')">
                             {{ $t('header.navigationExtra.sellOnMartfury') }}
                         </nuxt-link>
                     </li> -->
                     <!-- <li>
-                        <nuxt-link to="/store/account/order-tracking">
+                        <nuxt-link :to="localePath('/store/account/order-tracking')">
                             {{ $t('header.navigationExtra.trackYourOrder') }}
                         </nuxt-link>
                     </li> -->

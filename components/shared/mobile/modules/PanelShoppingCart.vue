@@ -31,7 +31,7 @@
                     <figure>
                         <div>
                             <nuxt-link
-                                to="/store/account/shopping-cart"
+                                :to="localePath('/store/account/shopping-cart')"
                                 class="ps-btn"
                             >
                                 View Cart
@@ -39,7 +39,7 @@
                         </div>
                         <div>
                             <nuxt-link
-                                to="/store/account/checkout"
+                                :to="localePath('/store/account/checkout')"
                                 class="ps-btn ps-btn--black"
                             >
                                 Checkout
@@ -48,7 +48,7 @@
                     </figure>
                 </div>
                 <div v-else class="ps-cart__footer">
-                    <nuxt-link to="/shop" class="ps-btn ps-btn--fullwidth">
+                    <nuxt-link :to="localePath('/shop')" class="ps-btn ps-btn--fullwidth">
                         Shop now
                     </nuxt-link>
                 </div>

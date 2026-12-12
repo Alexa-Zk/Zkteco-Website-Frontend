@@ -154,7 +154,7 @@
             />
         </div>
         <div class="ps-form__submit">
-            <nuxt-link to="/store/account/shopping-cart">
+            <nuxt-link :to="localePath('/store/account/shopping-cart')">
                 <i class="icon-arrow-left mr-1"></i>
                 Return to shopping cart
             </nuxt-link>
@@ -208,7 +208,7 @@ export default {
                     'shipping/getpersonalDetails',
                     payload
                 );
-                this.$router.push('/store/account/order-invoice');
+                this.$router.push(this.localePath('/store/account/order-invoice'));
             }
         }
     },

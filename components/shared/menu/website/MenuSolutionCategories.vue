@@ -1,6 +1,6 @@
 <template>
     <li class=" menu-item-has-children has-mega-menu">
-        <nuxt-link to="/solution">
+        <nuxt-link :to="localePath('/solution')">
             Solutions
         </nuxt-link>
         <div class="mega-menu">
@@ -10,7 +10,7 @@
                 :key="item.id"
             >
                 <h4>
-                    <nuxt-link :to="`/solution-categories/${item.slug}/`">
+                    <nuxt-link :to="localePath(`/solution-categories/${item.slug}/`)">
                         {{ item.name }}
                     </nuxt-link>
                 </h4>
@@ -19,7 +19,7 @@
                         v-for="subItem in item.solution_sub_cats"
                         :key="subItem.id"
                     >
-                        <nuxt-link :to="`/solution-sub/${subItem.slug}/`">
+                        <nuxt-link :to="localePath(`/solution-sub/${subItem.slug}/`)">
                             {{ subItem.name }}
                         </nuxt-link>
                     </li>
@@ -29,7 +29,7 @@
             <div class="mega-menu__column">
                 <h4>
                     <nuxt-link
-                        :to="`/biotime.africa`"
+                        :to="localePath(`/biotime.africa`)"
                         @click.prevent="handleClosePanel"
                     >
                         Cloud Solution
@@ -38,12 +38,12 @@
                 </h4>
                 <ul class="mega-menu__list">
                     <li>
-                        <nuxt-link :to="`/biotime.africa`">
+                        <nuxt-link :to="localePath(`/biotime.africa`)">
                             Biotime Africa
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link :to="`/africa-time-keeper`">
+                        <nuxt-link :to="localePath(`/africa-time-keeper`)">
                             Africa Time Keeper
                         </nuxt-link>
                     </li>

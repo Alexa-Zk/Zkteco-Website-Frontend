@@ -7,47 +7,47 @@
             </h3>
             <ul>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Best Seller
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         New Arrivals
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Women
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Men
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Girls
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Boys
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Baby
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Sales & Deals
                     </nuxt-link>
                 </li>
             </ul>
-            <nuxt-link to="/shop" class="ps-block__more-link">
+            <nuxt-link :to="localePath('/shop')" class="ps-block__more-link">
                 View All
             </nuxt-link>
         </div>

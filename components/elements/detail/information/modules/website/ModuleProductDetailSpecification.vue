@@ -3,8 +3,7 @@
         <p class="categories">
             <strong> Categories:</strong>
             <nuxt-link
-                :to="
-                    `/product-categories/${
+                :to="localePath(`/product-categories/${
                         product.product_categories
                             ? product.product_categories[0]
                                 ? product.product_categories[0].slug !==
@@ -13,8 +12,7 @@
                                     : 0
                                 : 0
                             : 0
-                    }`
-                "
+                    }`)"
             >
                 <span
                     class="ml-2 text-capitalize"

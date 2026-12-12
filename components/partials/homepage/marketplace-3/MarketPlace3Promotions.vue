@@ -1,6 +1,6 @@
 <template lang="html">
     <div class="ps-home-promotions">
-        <nuxt-link to="/">
+        <nuxt-link :to="localePath('/')">
             <img
                 src="~/static/img/promotions/home-5/simple.jpg"
                 alt="martfury"

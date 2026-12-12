@@ -4,7 +4,7 @@
         <div class="ps-product__meta">
             <p>
                 Categories:
-                <nuxt-link to="/shop">
+                <nuxt-link :to="localePath('/shop')">
                     <a class="ml-2 text-capitalize">
                         {{ product.product_category.name }}
                     </a>
@@ -61,7 +61,7 @@ export default {
             });
             setTimeout(
                 function() {
-                    this.$router.push('/account/checkout');
+                    this.$router.push(this.localePath('/account/checkout'));
                 }.bind(this),
                 500
             );

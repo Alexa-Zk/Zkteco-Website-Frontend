@@ -3,7 +3,7 @@
         <div class="header__top">
             <div class="ps-container">
                 <div class="header__left">
-                    <nuxt-link to="/store" class="ps-logo">
+                    <nuxt-link :to="localePath('/store')" class="ps-logo">
                         <img src="/img/logo-white.png" alt="zkteco logo" />
                     </nuxt-link>
                     <div class="menu--product-categories">

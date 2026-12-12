@@ -3,7 +3,7 @@
         <template v-for="menuItem in menu">
             <v-list-item v-if="!menuItem.subMenu">
                 <v-list-item-content>
-                    <nuxt-link :to="menuItem.url">
+                    <nuxt-link :to="localePath(menuItem.url)">
                         {{ menuItem.text }}
                     </nuxt-link>
                 </v-list-item-content>
@@ -11,7 +11,7 @@
             <v-list-group v-else no-action>
                 <template v-slot:activator>
                     <v-list-item-content>
-                        <nuxt-link :to="menuItem.url">
+                        <nuxt-link :to="localePath(menuItem.url)">
                             {{ menuItem.text }}
                         </nuxt-link>
                     </v-list-item-content>

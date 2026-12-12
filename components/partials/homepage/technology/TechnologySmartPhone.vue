@@ -5,22 +5,22 @@
                 <h3>Popular Smartphones & Tablets</h3>
                 <ul class="ps-section__links">
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Iphone
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             IPad
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Samsung
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             View All
                         </nuxt-link>
                     </li>

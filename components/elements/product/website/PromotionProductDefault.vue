@@ -26,13 +26,11 @@
         </div>
         <div class="ps-product__container">
             <nuxt-link
-                :to="
-                    `/website/shop/catgories-product/${
+                :to="localePath(`/website/shop/catgories-product/${
                         product.product_category
                             ? product.product_category.id
                             : 0
-                    }`
-                "
+                    }`)"
                 class="ps-product__vendor"
             >
                 {{
@@ -43,7 +41,7 @@
             </nuxt-link>
             <div class="ps-product__content">
                 <nuxt-link
-                    :to="`/product/${product.slug}/`"
+                    :to="localePath(`/product/${product.slug}/`)"
                     class="ps-product__title"
                 >
                     {{ product.name }}
@@ -113,7 +111,7 @@ export default {
     }),
     methods: {
         handleAddToCart() {
-            this.$router.push('/store/shop');
+            this.$router.push(this.localePath('/store/shop'));
         }
     }
 };

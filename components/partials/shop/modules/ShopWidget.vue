@@ -101,7 +101,7 @@ export default {
                 'product/getProductsByPriceRange',
                 params
             );
-            await this.$router.push(`/search?${serializeQuery(params)}`);
+            await this.$router.push(this.localePath(`/search?${serializeQuery(params)}`));
         }
     }
 };

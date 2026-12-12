@@ -11,7 +11,7 @@
                             It seems we can't find what you're looking
                             for. Perhaps searching can help or go back
                             to
-                            <nuxt-link to="/">
+                            <nuxt-link :to="localePath('/')">
                                 Homepage
                             </nuxt-link>
                         </p>

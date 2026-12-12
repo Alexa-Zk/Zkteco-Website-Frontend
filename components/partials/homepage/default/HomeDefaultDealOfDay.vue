@@ -7,7 +7,7 @@
                         <h3>Newest Arrivals</h3>
                     </div>
                 </div>
-                <nuxt-link to="/store/shop">
+                <nuxt-link :to="localePath('/store/shop')">
                     {{ $t('common.viewAll') }}
                 </nuxt-link>
             </div>

@@ -150,7 +150,7 @@ export default {
                             title: 'Success!',
                             text: `${response.message}! Please Login`
                         });
-                        this.$router.push('/store/account/login');
+                        this.$router.push(this.localePath('/store/account/login'));
                     } else {
                         this.$notify({
                             group: 'addCartSuccess',

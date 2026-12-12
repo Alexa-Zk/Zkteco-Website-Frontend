@@ -1,15 +1,15 @@
 <template lang="html">
     <div class="navigation__right">
-        <nuxt-link to="/store/account/shopping-cart" class="header__extra">
+        <nuxt-link :to="localePath('/store/account/shopping-cart')" class="header__extra">
             <i class="icon-bag2"></i>
             <span>
                 <i>{{ total }}</i>
             </span>
         </nuxt-link>
-        <nuxt-link v-if="!isLoggedIn" to="/store/account/login" class="header__extra">
+        <nuxt-link v-if="!isLoggedIn" :to="localePath('/store/account/login')" class="header__extra">
             <i class="icon-user"></i>
         </nuxt-link>
-        <nuxt-link v-if="isLoggedIn" to="/store/account/user-information" class="header__extra">
+        <nuxt-link v-if="isLoggedIn" :to="localePath('/store/account/user-information')" class="header__extra">
             <i class="icon-user"></i>
         </nuxt-link>
     </div>

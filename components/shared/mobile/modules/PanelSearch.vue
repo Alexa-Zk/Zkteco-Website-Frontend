@@ -72,7 +72,7 @@ export default {
         },
         handleSubmit() {
             if (this.searchText !== null || this.searchText !== '') {
-                this.$router.push(`/store/search?keyword=${this.searchText}`);
+                this.$router.push(this.localePath(`/store/search?keyword=${this.searchText}`));
             }
         }
     }

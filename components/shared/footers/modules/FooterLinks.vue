@@ -4,7 +4,7 @@
             <strong>Entrance Control</strong>
             <nuxt-link
                 v-for="item in consumerElectric"
-                :to="item.url"
+                :to="localePath(item.url)"
                 :key="item.text"
             >
                 {{ item.text }}
@@ -14,7 +14,7 @@
             <strong>POS Terminal</strong>
             <nuxt-link
                 v-for="item in clothingAndApparel"
-                :to="item.url"
+                :to="localePath(item.url)"
                 :key="item.text"
             >
                 {{ item.text }}
@@ -24,7 +24,7 @@
             <strong>Access Control</strong>
             <nuxt-link
                 v-for="item in gardenAndKitchen"
-                :to="item.url"
+                :to="localePath(item.url)"
                 :key="item.text"
             >
                 {{ item.text }}
@@ -34,7 +34,7 @@
             <strong>Time Attendance:</strong>
             <nuxt-link
                 v-for="item in healthAndBeauty"
-                :to="item.url"
+                :to="localePath(item.url)"
                 :key="item.text"
             >
                 {{ item.text }}
@@ -44,7 +44,7 @@
             <strong>Green Label:</strong>
             <nuxt-link
                 v-for="item in jewelryAndWatch"
-                :to="item.url"
+                :to="localePath(item.url)"
                 :key="item.text"
             >
                 {{ item.text }}
@@ -54,7 +54,7 @@
             <strong>Smart Locks:</strong>
             <nuxt-link
                 v-for="item in computerAndTechnology"
-                :to="item.url"
+                :to="localePath(item.url)"
                 :key="item.text"
             >
                 {{ item.text }}

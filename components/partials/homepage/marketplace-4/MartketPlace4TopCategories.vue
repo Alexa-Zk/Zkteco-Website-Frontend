@@ -5,7 +5,7 @@
             <div class="row">
                 <div class="col-xl-2 col-lg-2 col-md-4 col-sm-4 col-6 ">
                     <div class="ps-block--category">
-                        <nuxt-link to="/shop" class="ps-block__overlay">
+                        <nuxt-link :to="localePath('/shop')" class="ps-block__overlay">
                         </nuxt-link>
                         <!-- <img
                             src="~/static/img/categories/1.jpg"
@@ -17,7 +17,7 @@
                 </div>
                 <div class="col-xl-2 col-lg-2 col-md-4 col-sm-4 col-6 ">
                     <div class="ps-block--category">
-                        <nuxt-link to="/shop" class="ps-block__overlay">
+                        <nuxt-link :to="localePath('/shop')" class="ps-block__overlay">
                         </nuxt-link>
                         <!-- <img
                             src="~/static/img/categories/2.jpg"
@@ -28,7 +28,7 @@
                 </div>
                 <div class="col-xl-2 col-lg-2 col-md-4 col-sm-4 col-6 ">
                     <div class="ps-block--category">
-                        <nuxt-link to="/shop" class="ps-block__overlay">
+                        <nuxt-link :to="localePath('/shop')" class="ps-block__overlay">
                         </nuxt-link>
                         <!-- <img
                             src="~/static/img/categories/3.jpg"
@@ -39,7 +39,7 @@
                 </div>
                 <div class="col-xl-2 col-lg-2 col-md-4 col-sm-4 col-6 ">
                     <div class="ps-block--category">
-                        <nuxt-link to="/shop" class="ps-block__overlay">
+                        <nuxt-link :to="localePath('/shop')" class="ps-block__overlay">
                         </nuxt-link>
                         <!-- <img
                             src="~/static/img/categories/4.jpg"
@@ -50,7 +50,7 @@
                 </div>
                 <div class="col-xl-2 col-lg-2 col-md-4 col-sm-4 col-6 ">
                     <div class="ps-block--category">
-                        <nuxt-link to="/shop" class="ps-block__overlay">
+                        <nuxt-link :to="localePath('/shop')" class="ps-block__overlay">
                         </nuxt-link>
                         <!-- <img
                             src="~/static/img/categories/5.jpg"
@@ -61,7 +61,7 @@
                 </div>
                 <div class="col-xl-2 col-lg-2 col-md-4 col-sm-4 col-6 ">
                     <div class="ps-block--category">
-                        <nuxt-link to="/shop" class="ps-block__overlay">
+                        <nuxt-link :to="localePath('/shop')" class="ps-block__overlay">
                         </nuxt-link>
                         <!-- <img
                             src="~/static/img/categories/6.jpg"

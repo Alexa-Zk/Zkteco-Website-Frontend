@@ -48,7 +48,7 @@
                                 <TableInvoice :products="cartProducts" />
                             </div>
                             <div class="ps-form__submit">
-                                <nuxt-link to="/store/account/checkout">
+                                <nuxt-link :to="localePath('/store/account/checkout')">
                                     <i class="icon-arrow-left mr-1"></i>
                                     Back to checkout
                                 </nuxt-link>
@@ -143,7 +143,7 @@ export default {
                         'product/clearAllCartState',
                         payload
                     );
-                    this.$router.push('/store/page/thank-you');
+                    this.$router.push(this.localePath('/store/page/thank-you'));
                     this.loading = false;
                 } else {
                     this.$notify({

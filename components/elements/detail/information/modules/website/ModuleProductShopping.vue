@@ -96,7 +96,7 @@ export default {
                     if (isBuyNow && isBuyNow === true) {
                         setTimeout(
                             function() {
-                                this.$router.push('/account/checkout');
+                                this.$router.push(this.localePath('/account/checkout'));
                             }.bind(this),
                             500
                         );

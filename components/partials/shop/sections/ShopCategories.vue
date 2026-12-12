@@ -14,7 +14,7 @@
                         <h4>{{ category.title }}</h4>
                         <ul>
                             <li v-for="link in category.links" :key="link">
-                                <nuxt-link to="/shop">
+                                <nuxt-link :to="localePath('/shop')">
                                     <a>{{ link }}</a>
                                 </nuxt-link>
                             </li>

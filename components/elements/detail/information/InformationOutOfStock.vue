@@ -4,7 +4,7 @@
         <div class="ps-product__desc">
             <p>
                 Sold By:
-                <nuxt-link to="/shop">
+                <nuxt-link :to="localePath('/shop')">
                     <strong> {{ product.vendor }}</strong>
                 </nuxt-link>
                 Status:

@@ -1,7 +1,7 @@
 <template lang="html">
     <div class="ps-home-promotions ps-home-promotions-2">
         <div class="container">
-            <nuxt-link to="/shop">
+            <nuxt-link :to="localePath('/shop')">
                 <a class="ps-collection">
                     <img
                         src="~/static/img/promotions/home-8/1.jpg"

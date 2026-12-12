@@ -7,7 +7,7 @@
                     <i class="fa fa-check-circle"></i>
                     <h3>Orders created successfully</h3>
                     <p>You will be contacted shortly</p>
-                    <a href="/store/shop">Go to product pages</a>
+                    <a :href="localePath('/store/shop')">Go to product pages</a>
                 </div>
             </div>
         </div>

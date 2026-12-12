@@ -21,11 +21,11 @@
                     These cookies collect data to remember choices users make to improve and give a more personalised experience.
                     <br/>
                     Learn more about how we use cookies in our                     
-                    <nuxt-link class="" to="/website/page/privacy-policy"
+                    <nuxt-link class="" :to="localePath('/website/page/privacy-policy')"
                         >cookie policy</nuxt-link
                     >
                     and
-                    <nuxt-link class="" to="/website/page/privacy-policy"
+                    <nuxt-link class="" :to="localePath('/website/page/privacy-policy')"
                         >privacy policy</nuxt-link
                     >.
                 </div>

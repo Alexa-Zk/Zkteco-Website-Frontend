@@ -4,17 +4,17 @@
             <h3>Best Seller Items</h3>
             <ul class="ps-section__links">
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Clothing & Apparel
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Garden & Kitchen
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Consumer Electrics
                     </nuxt-link>
                 </li>

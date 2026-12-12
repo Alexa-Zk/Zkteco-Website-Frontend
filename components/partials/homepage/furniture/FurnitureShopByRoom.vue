@@ -13,7 +13,7 @@
                     >
                         <div class="ps-block--category-room">
                             <div class="ps-block__thumbnail">
-                                <nuxt-link to="/shop">
+                                <nuxt-link :to="localePath('/shop')">
                                     <a>
                                         <img
                                             :src="room.imagePath"
@@ -23,7 +23,7 @@
                                 </nuxt-link>
                             </div>
                             <div class="ps-block__content">
-                                <nuxt-link to="/shop">
+                                <nuxt-link :to="localePath('/shop')">
                                     {{ room.title }}
                                 </nuxt-link>
                             </div>

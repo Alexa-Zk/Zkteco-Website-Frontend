@@ -23,9 +23,7 @@
                         <v-list-group>
                             <template v-slot:activator>
                                 <nuxt-link
-                                    :to="
-                                        `/solution-categories/${category.slug}`
-                                    "
+                                    :to="localePath(`/solution-categories/${category.slug}`)"
                                 >
                                     <v-list-item-title>{{
                                         category.name
@@ -42,9 +40,7 @@
                                 <template v-slot:activator>
                                     <v-list-item-content>
                                         <nuxt-link
-                                            :to="
-                                                `/solution-sub/${solution.slug}`
-                                            "
+                                            :to="localePath(`/solution-sub/${solution.slug}`)"
                                             ><v-list-item-title
                                                 >{{ solution.name }}
                                             </v-list-item-title></nuxt-link

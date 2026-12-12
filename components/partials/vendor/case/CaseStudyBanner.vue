@@ -10,7 +10,7 @@
             <h2>
                 {{ formatted.title }}
             </h2>
-            <!-- <nuxt-link to="/vendor/store-list" class="ps-btn ps-btn--lg">
+            <!-- <nuxt-link :to="localePath('/vendor/store-list')" class="ps-btn ps-btn--lg">
                 Start Selling
             </nuxt-link> -->
         </div>

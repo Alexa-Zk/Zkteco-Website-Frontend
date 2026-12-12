@@ -21,12 +21,12 @@
                             <h4>{{ category.title }}</h4>
                             <ul>
                                 <li v-for="link in category.links" :key="link">
-                                    <nuxt-link to="/shop">
+                                    <nuxt-link :to="localePath('/shop')">
                                         {{ link }}
                                     </nuxt-link>
                                 </li>
                                 <li class="more">
-                                    <nuxt-link to="/shop">
+                                    <nuxt-link :to="localePath('/shop')">
                                         More
                                         <i class="icon-chevron-right"></i>
                                     </nuxt-link>

@@ -3,7 +3,7 @@
         <div class="ps-panel__header">
             <h3>Armatura</h3>
             <a
-                href="/armatura"
+                :href="localePath('/armatura')"
                 class="ps-panel__close"
                 @click.prevent="handleClosePanel"
             >
@@ -19,7 +19,7 @@
                     </content-placeholders>
                 </div>
                 <li v-for="category in getArmatura">
-                    <nuxt-link :to="`/sub-categories/${category.slug}/`">{{
+                    <nuxt-link :to="localePath(`/sub-categories/${category.slug}/`)">{{
                         category.name
                     }}</nuxt-link>
                 </li>

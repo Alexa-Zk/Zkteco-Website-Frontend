@@ -90,7 +90,7 @@ export default {
                 });
                 if (response.status) {
                     this.$store.dispatch('auth/setAuthStatus', true);
-                    this.$router.push('/store');
+                    this.$router.push(this.localePath('/store'));
                     this.loading = false;
                 } else {
                     this.loading = false;

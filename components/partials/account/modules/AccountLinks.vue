@@ -2,14 +2,14 @@
     <ul>
         <template v-for="link in links">
             <li :key="link.text" :class="link.active ? 'active' : ''">
-                <nuxt-link :to="link.url">
+                <nuxt-link :to="localePath(link.url)">
                     <i :class="link.icon"></i>
                     {{ link.text }}
                 </nuxt-link>
             </li>
         </template>
         <li>
-            <nuxt-link to="/store/account/my-account">
+            <nuxt-link :to="localePath('/store/account/my-account')">
                 <a href="#" @click.prevent="handleLogout">
                     <i class="icon-power-switch"></i>
                     Logout
@@ -31,7 +31,7 @@ export default {
     methods: {
         handleLogout() {
             this.$store.dispatch('auth/setAuthStatus', false);
-            this.$router.push('/store/account/login')
+            this.$router.push(this.localePath('/store/account/login'))
         }
     }
 };

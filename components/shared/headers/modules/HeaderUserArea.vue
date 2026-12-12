@@ -4,10 +4,10 @@
             <i class="icon-user"></i>
         </div>
         <div class="ps-block__right">
-            <nuxt-link to="/store/account/login">
+            <nuxt-link :to="localePath('/store/account/login')">
                 {{ $t('header.login') }}
             </nuxt-link>
-            <nuxt-link to="/store/account/register">
+            <nuxt-link :to="localePath('/store/account/register')">
                 {{ $t('header.register') }}
             </nuxt-link>
         </div>
@@ -17,7 +17,7 @@
         <div class="ps-block__content">
             <ul class="ps-list--arrow">
                 <li v-for="link in accountLinks" :key="link.text">
-                    <nuxt-link :to="link.url">
+                    <nuxt-link :to="localePath(link.url)">
                         {{ link.text }}
                     </nuxt-link>
                 </li>
@@ -62,7 +62,7 @@ export default {
     methods: {
         handleLogout() {
             this.$store.dispatch('auth/setAuthStatus', false);
-            this.$router.push('/store/account/login')
+            this.$router.push(this.localePath('/store/account/login'))
         }
     }
 };

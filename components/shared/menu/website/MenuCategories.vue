@@ -4,7 +4,7 @@
             <menu-dropdown v-if="item.subMenu" :menu-data="item" />
             <menu-mega v-else-if="item.mega" :menu-data="item" />
             <li v-else :key="item.text">
-                <nuxt-link :to="item.url">
+                <nuxt-link :to="localePath(item.url)">
                     {{ item.text }}
                 </nuxt-link>
             </li>

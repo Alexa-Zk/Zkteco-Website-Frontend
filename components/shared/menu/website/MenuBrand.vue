@@ -1,23 +1,23 @@
 <template>
     <li class=" menu-item-has-children has-mega-menu">
-        <nuxt-link to="/biotime.africa">
+        <nuxt-link :to="localePath('/biotime.africa')">
             Brand
         </nuxt-link>
         <div class="mega-menu menu-item-has-children has-mega-menu"> 
             <div>
                 <h4 class="brands">
-                    <nuxt-link :to="`/biotime.africa`">
+                    <nuxt-link :to="localePath(`/biotime.africa`)">
                         Cloud Solution
                     </nuxt-link>
                 </h4>
                 <ul class="mega-menu__list">
                     <li>
-                        <nuxt-link :to="`/biotime.africa`">
+                        <nuxt-link :to="localePath(`/biotime.africa`)">
                             Biotime Africa
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link :to="`/africa-time-keeper`">
+                        <nuxt-link :to="localePath(`/africa-time-keeper`)">
                             Africa Time Keeper
                         </nuxt-link>
                     </li>

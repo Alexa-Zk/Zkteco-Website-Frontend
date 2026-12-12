@@ -1,20 +1,14 @@
 <template lang="html">
     <div class="ps-dropdown language">
-        <!-- <a href="#" @click.prevent>
-            <img :src="selectedLocale.image" alt="" />
-            {{ selectedLocale.text }}
-        </a>
-        <ul class="ps-dropdown-menu">
-            <li v-for="language in languages" :key="language.id">
-                <a
-                    href="#"
-                    @click.prevent="handleSwitchLanguage(language.code)"
-                >
-                    <img :src="language.image" alt="" />
-                    {{ language.text }}
-                </a>
-            </li>
-        </ul> -->
+        <client-only>
+            <v-google-translate
+                ref="googleTranslate"
+                :default-language-code="currentLocale"
+                :fetch-browser-language="false"
+                :languages="languages"
+                @select="handleSwitchLanguage"
+            />
+        </client-only>
     </div>
 </template>
 
@@ -22,14 +16,9 @@
 export default {
     name: 'LanguageSwicher',
     computed: {
-        // currentLocale() {
-        //     return this.$i18n.locale;
-        // },
-        // selectedLocale() {
-        //     return this.languages.find(
-        //         item => item.code === this.currentLocale
-        //     );
-        // }
+        currentLocale() {
+            return this.$i18n.locale;
+        }
     },
     data() {
         return {
@@ -37,15 +26,50 @@ export default {
                 {
                     id: 1,
                     code: 'en',
-                    image: '/img/flag/en.png',
-                    text: 'English'
+                    name: 'English',
+                    cname: '英语',
+                    ename: 'English'
+                },
+                {
+                    id: 2,
+                    code: 'fr',
+                    name: 'Français',
+                    cname: '法语',
+                    ename: 'French'
                 }
             ]
         };
     },
+    watch: {
+        '$route.fullPath'() {
+            this.$nextTick(this.applyCurrentTranslation);
+        }
+    },
+    mounted() {
+        this.syncGoogleTranslateCookie(this.currentLocale);
+    },
     methods: {
-        handleSwitchLanguage(locale) {
-            this.$router.push(this.switchLocalePath(locale));
+        handleSwitchLanguage(language) {
+            const locale = language && language.code;
+            if (locale !== this.currentLocale) {
+                this.$router.push(this.switchLocalePath(locale));
+            }
+        },
+        applyCurrentTranslation() {
+            this.syncGoogleTranslateCookie(this.currentLocale);
+            const translator = this.$refs.googleTranslate;
+            if (
+                translator &&
+                typeof translator.translateHandler === 'function' &&
+                typeof translator.doGTranslate === 'function'
+            ) {
+                translator.translateHandler(this.currentLocale);
+            }
+        },
+        syncGoogleTranslateCookie(locale) {
+            if (typeof document !== 'undefined' && locale) {
+                document.cookie = `googtrans=/en/${locale};path=/`;
+            }
         }
     }
 };

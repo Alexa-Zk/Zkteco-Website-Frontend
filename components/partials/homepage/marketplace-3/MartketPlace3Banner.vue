@@ -8,7 +8,7 @@
                 <div class="ps-carousel" v-swiper:mySwiper="swiperOption">
                     <div class="swiper-wrapper">
                         <div class="swiper-slide">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <img
                                     src="~/static/img/slider/home-5/1.jpg"
                                     alt="martfury"
@@ -16,7 +16,7 @@
                             </nuxt-link>
                         </div>
                         <div class="swiper-slide">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <img
                                     src="~/static/img/slider/home-5/2.jpg"
                                     alt="martfury"
@@ -24,7 +24,7 @@
                             </nuxt-link>
                         </div>
                         <div class="swiper-slide">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <img
                                     src="~/static/img/slider/home-5/3.jpg"
                                     alt="martfury"
@@ -45,7 +45,7 @@
                         class="swiper-pagination swiper-pagination-bullets"
                     ></div>
                 </div>
-                <nuxt-link to="/shop">
+                <nuxt-link :to="localePath('/shop')">
                     <img
                         src="~/static/img/slider/home-5/promotion-6.jpg"
                         alt="martfury"
@@ -53,31 +53,31 @@
                 </nuxt-link>
             </div>
             <div class="ps-section__right">
-                <nuxt-link to="/shop">
+                <nuxt-link :to="localePath('/shop')">
                     <img
                         src="~/static/img/slider/home-5/promotion-1.jpg"
                         alt="martfury"
                     />
                 </nuxt-link>
-                <nuxt-link to="/shop">
+                <nuxt-link :to="localePath('/shop')">
                     <img
                         src="~/static/img/slider/home-5/promotion-2.jpg"
                         alt="martfury"
                     />
                 </nuxt-link>
-                <nuxt-link to="/shop" class="wide">
+                <nuxt-link :to="localePath('/shop')" class="wide">
                     <img
                         src="~/static/img/slider/home-5/promotion-3.jpg"
                         alt="martfury"
                     />
                 </nuxt-link>
-                <nuxt-link to="/shop">
+                <nuxt-link :to="localePath('/shop')">
                     <img
                         src="~/static/img/slider/home-5/promotion-4.jpg"
                         alt="martfury"
                     />
                 </nuxt-link>
-                <nuxt-link to="/shop">
+                <nuxt-link :to="localePath('/shop')">
                     <img
                         src="~/static/img/slider/home-5/promotion-5.jpg"
                         alt="martfury"

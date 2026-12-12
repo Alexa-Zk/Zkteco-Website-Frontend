@@ -4,7 +4,7 @@
             <div class="navigation__right">
                 <ul class="mega-menu__list">
                     <!--li class="menu-item-has-dropdown">
-                        <nuxt-link to="/about-us">
+                        <nuxt-link :to="localePath('/about-us')">
                             About Us
                         </nuxt-link>
                     </li -->
@@ -17,11 +17,11 @@
                             </button>
 
                             <div class="dropdown-content">
-                                <nuxt-link to="/about-us">
+                                <nuxt-link :to="localePath('/about-us')">
                                     About Us
                                 </nuxt-link>
 
-                                <nuxt-link to="/experience-center">
+                                <nuxt-link :to="localePath('/experience-center')">
                                     Experience Center
                                 </nuxt-link>
                             </div>
@@ -29,13 +29,13 @@
                     </li>
                     |
                     <li class="menu-item-has-dropdown">
-                        <nuxt-link to="/news-center">
+                        <nuxt-link :to="localePath('/news-center')">
                            Blog
                         </nuxt-link>
                     </li>
                     |
                     <li class="menu-item-has-dropdown">
-                        <nuxt-link to="/contact">
+                        <nuxt-link :to="localePath('/contact')">
                             Contact Us
                         </nuxt-link>
                     </li>
@@ -44,7 +44,7 @@
                         v-if="!isLoggedInToDownload"
                         class="menu-item-has-dropdown"
                     >
-                        <nuxt-link to="/auth/login">
+                        <nuxt-link :to="localePath('/auth/login')">
                             Login
                         </nuxt-link>
                     </li>
@@ -59,12 +59,7 @@
                     </li>
                     |
                     <li class="menu-item-has-dropdown">
-                        <client-only>
-                            <v-google-translate
-                                :defaultLanguageCode="defaultLanguageCode"
-                                :languages="languages"
-                            />
-                        </client-only>
+                        <language-swicher />
                     </li>
                     |
                     <li>
@@ -88,7 +83,7 @@
                         </v-menu>
                     </li>
                     <!-- <li class="menu-item-has-dropdown">
-                        <nuxt-link to="/store/account/register">
+                        <nuxt-link :to="localePath('/store/account/register')">
                             Register
                         </nuxt-link>
                     </li> -->
@@ -114,21 +109,11 @@ export default {
     },
     data() {
         return {
-            defaultLanguageCode: 'en',
             items: [
                 { title: 'International', url: 'https://www.zkteco.com/en/' },
                 { title: 'Turkey', url: 'https://zkteco.com.tr/' },
                 { title: 'Senegal', url: 'https://www.zkteco-ao.com/' }
             ],
-            languages: [
-                {
-                    code: 'en',
-                    name: 'English',
-                    cname: '英语',
-                    ename: 'English'
-                },
-                { code: 'fr', name: 'Français', cname: '法语', ename: 'French' }
-            ]
         };
     },
     computed: {
@@ -142,7 +127,7 @@ export default {
     methods: {
         logoutDownloads() {
             this.$store.dispatch('auth/logoutDownloadToken');
-            this.$router.push('/');
+            this.$router.push(this.localePath('/'));
         }
     }
 };

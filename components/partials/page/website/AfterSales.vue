@@ -8,7 +8,7 @@
                 <div class="ps-row">
                     <div class="ps-column">
                         <nuxt-link
-                            to="/support/product-warranty"
+                            :to="localePath('/support/product-warranty')"
                             class="ps-post__title"
                         >
                             <policy />
@@ -16,14 +16,14 @@
                         </nuxt-link>
                     </div>
                     <div class="ps-column">
-                        <nuxt-link to="/support" class="ps-post__title">
+                        <nuxt-link :to="localePath('/support')" class="ps-post__title">
                             <faq />
                             FAQs
                         </nuxt-link>
                     </div>
                     <div class="ps-column">
                         <nuxt-link
-                            to="/support/anti-counterfeiting"
+                            :to="localePath('/support/anti-counterfeiting')"
                             class="ps-post__title"
                         >
                             <counterfeit />
@@ -32,7 +32,7 @@
                     </div>
                     <div class="ps-column">
                         <nuxt-link
-                            to="/support/warranty-check"
+                            :to="localePath('/support/warranty-check')"
                             class="ps-post__title"
                         >
                             <policy />
@@ -40,7 +40,7 @@
                         </nuxt-link>
                     </div>
                     <!--div class="ps-column">
-                        <nuxt-link to="/support/tickets" class="ps-post__title">
+                        <nuxt-link :to="localePath('/support/tickets')" class="ps-post__title">
                             <support />
                             Support Tickets
                         </nuxt-link>

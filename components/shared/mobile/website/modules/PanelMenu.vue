@@ -11,23 +11,20 @@
             </a>
         </div>
         <div class="ps-panel__content">
-            <!-- <div class="ps-site-actions">
+            <div class="ps-site-actions">
                 <div class="row">
-                    <div class="col-6">
-                        <mobile-currency-switcher />
-                    </div>
-                    <div class="col-6">
+                    <div class="col-12">
                         <mobile-languge-switcher />
                     </div>
                 </div>
-            </div> -->
+            </div>
             <v-list class="menu--mobile">
                 <template v-for="menuItem in menu">
                     <v-list-group v-if="menuItem.subMenu" no-action>
                         <template v-slot:activator>
                             <v-list-item-content>
                                 <nuxt-link
-                                    :to="menuItem.url"
+                                    :to="localePath(menuItem.url)"
                                     @click="handleClosePanel"
                                 >
                                     {{ menuItem.text }}
@@ -40,7 +37,7 @@
                         <template v-slot:activator>
                             <v-list-item-content>
                                 <nuxt-link
-                                    :to="menuItem.url"
+                                    :to="localePath(menuItem.url)"
                                     @click="handleClosePanel"
                                 >
                                     {{ menuItem.text }}
@@ -53,7 +50,7 @@
                                     <template v-slot:activator>
                                         <v-list-item-content>
                                             <nuxt-link
-                                                :to="menuItem.url"
+                                                :to="localePath(menuItem.url)"
                                                 @click="handleClosePanel"
                                             >
                                                 {{ megaItem.heading }}
@@ -70,7 +67,7 @@
                     <v-list-item v-else>
                         <v-list-item-content>
                             <nuxt-link
-                                :to="menuItem.url"
+                                :to="localePath(menuItem.url)"
                                 @click="handleClosePanel"
                             >
                                 {{ menuItem.text }}

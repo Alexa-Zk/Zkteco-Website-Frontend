@@ -8,22 +8,22 @@
                 <h3>Computers & Technologies</h3>
                 <ul class="ps-section__links">
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             New Arrivals
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Best seller
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Must Popular
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             View All
                         </nuxt-link>
                     </li>

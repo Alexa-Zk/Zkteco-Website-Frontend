@@ -4,57 +4,57 @@
             <h3>Consumer Electronics</h3>
             <ul>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Best Seller
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         New Arrivals
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         TV Television
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Air Condition
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Washing Machine
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Microwave
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Refrigerator
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Office Electronic
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Car Electronic
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Sales & Deals
                     </nuxt-link>
                 </li>
             </ul>
-            <nuxt-link to="/shop" class="ps-block__more-link">
+            <nuxt-link :to="localePath('/shop')" class="ps-block__more-link">
                 View All
             </nuxt-link>
         </div>

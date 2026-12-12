@@ -35,7 +35,7 @@
                 <nuxt-link
                     v-for="image in images.sub_homepage_images"
                     :key="image.id"
-                    to="/shop"
+                    :to="localePath('/shop')"
                     class="ps-collection"
                 >
                     <img :src="image.image[0].url" :alt="image.name" />

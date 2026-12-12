@@ -11,12 +11,12 @@
                 <div class="header__right">
                     <ul class="header__top-links">
                         <li>
-                            <nuxt-link to="/vendor/store-list">
+                            <nuxt-link :to="localePath('/vendor/store-list')">
                                 Store Location
                             </nuxt-link>
                         </li>
                         <li>
-                            <nuxt-link to="/page/blank">
+                            <nuxt-link :to="localePath('/page/blank')">
                                 Track Your Order
                             </nuxt-link>
                         </li>
@@ -33,7 +33,7 @@
         <div class="header__content">
             <div class="container">
                 <div class="header__content-left">
-                    <nuxt-link to="/home/market-place">
+                    <nuxt-link :to="localePath('/home/market-place')">
                         <a class="ps-logo">
                             <img src="~/static/img/logo.png" alt="martfury" />
                         </a>

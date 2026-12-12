@@ -4,7 +4,7 @@
         <div class="ps-product__meta">
             <p>
                 Brand:
-                <nuxt-link to="/shop">
+                <nuxt-link :to="localePath('/shop')">
                     <a class="ml-2 text-capitalize">
                         {{ product.vendor }}
                     </a>

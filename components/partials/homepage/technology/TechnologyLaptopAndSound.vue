@@ -5,42 +5,42 @@
                 <h3>Best Seller Laptops & Sounds</h3>
                 <ul class="ps-section__links">
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Apple
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Laptop
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Asus
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Marshall
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Speaker
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             JBL
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             Speaker
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/shop">
+                        <nuxt-link :to="localePath('/shop')">
                             View All
                         </nuxt-link>
                     </li>

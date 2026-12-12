@@ -10,12 +10,12 @@
                 <div class="header__right">
                     <ul class="header__top-links">
                         <li>
-                            <nuxt-link to="/vendor/store-list">
+                            <nuxt-link :to="localePath('/vendor/store-list')">
                                 Store Location
                             </nuxt-link>
                         </li>
                         <li>
-                            <nuxt-link to="/account/order-tracking">
+                            <nuxt-link :to="localePath('/account/order-tracking')">
                                 Tract your order
                             </nuxt-link>
                         </li>
@@ -32,7 +32,7 @@
         <div class="header__content">
             <div class="container">
                 <div class="header__content-left">
-                    <nuxt-link to="/home/auto-part">
+                    <nuxt-link :to="localePath('/home/auto-part')">
                         <a class="ps-logo">
                             <img
                                 src="~/static/img/logo-autopart.png"
@@ -48,37 +48,37 @@
                         <div class="menu__content">
                             <ul class="menu--dropdown">
                                 <li>
-                                    <nuxt-link to="/shop">
+                                    <nuxt-link :to="localePath('/shop')">
                                         Interior
                                     </nuxt-link>
                                 </li>
                                 <li>
-                                    <nuxt-link to="/shop">
+                                    <nuxt-link :to="localePath('/shop')">
                                         Wheels & Tires
                                     </nuxt-link>
                                 </li>
                                 <li>
-                                    <nuxt-link to="/shop">
+                                    <nuxt-link :to="localePath('/shop')">
                                         Exterior
                                     </nuxt-link>
                                 </li>
                                 <li>
-                                    <nuxt-link to="/shop">
+                                    <nuxt-link :to="localePath('/shop')">
                                         Performance
                                     </nuxt-link>
                                 </li>
                                 <li>
-                                    <nuxt-link to="/shop">
+                                    <nuxt-link :to="localePath('/shop')">
                                         Body parts
                                     </nuxt-link>
                                 </li>
                                 <li>
-                                    <nuxt-link to="/shop">
+                                    <nuxt-link :to="localePath('/shop')">
                                         Lighting
                                     </nuxt-link>
                                 </li>
                                 <li>
-                                    <nuxt-link to="/shop">
+                                    <nuxt-link :to="localePath('/shop')">
                                         Accessories
                                     </nuxt-link>
                                 </li>
@@ -111,7 +111,7 @@
             <div class="container">
                 <ul class="menu menu--technology">
                     <li v-for="menuItem in menuAutopart" :key="menuItem.text">
-                        <nuxt-link :to="menuItem.url">
+                        <nuxt-link :to="localePath(menuItem.url)">
                             {{ menuItem.text }}
                         </nuxt-link>
                     </li>

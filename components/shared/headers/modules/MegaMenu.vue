@@ -6,7 +6,7 @@
                 i(v-if="item.subMenu").icon.feather.icon-chevron-right
             .mega-menu__content(v-if="item.subMenu")
                 .mega-menu__column(v-for="subMenuItem in item.subMenu")
-                    h5: nuxt-link(:to="subMenuItem.url") {{ subMenuItem.heading }}
+                    h5: nuxt-link(:to="localePath(subMenuItem.url)") {{ subMenuItem.heading }}
                     MegaItem(:menuData="subMenuItem.subMenu")
 </template>
 

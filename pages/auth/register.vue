@@ -6,12 +6,12 @@
                 <div class="ps-form--account">
                     <ul class="ps-tab-list">
                         <li>
-                            <nuxt-link to="/auth/login">
+                            <nuxt-link :to="localePath('/auth/login')">
                                 Login
                             </nuxt-link>
                         </li>
                         <li class="active">
-                            <nuxt-link to="/auth/register">
+                            <nuxt-link :to="localePath('/auth/register')">
                                 Register
                             </nuxt-link>
                         </li>
@@ -66,7 +66,7 @@
                                                 I have read and agree to
                                                 <a
                                                     target="_blank"
-                                                    href="/website/page/privacy-policy"
+                                                    :href="localePath('/website/page/privacy-policy')"
                                                     @click.stop
                                                 >
                                                     Membership Registration
@@ -74,7 +74,7 @@
                                                 >,
                                                 <a
                                                     target="_blank"
-                                                    href="/website/page/privacy-policy"
+                                                    :href="localePath('/website/page/privacy-policy')"
                                                     @click.stop
                                                 >
                                                     Privacy Policy
@@ -180,7 +180,7 @@ export default {
                         'https://admin.zkteco-wa.com/maillists',
                         payload
                     );
-                    this.$router.push('/auth/login');
+                    this.$router.push(this.localePath('/auth/login'));
                     this.loading = false;
                 } else {
                     this.loading = false;

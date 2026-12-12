@@ -6,12 +6,12 @@
                 <div class="ps-form--account">
                     <ul class="ps-tab-list">
                         <!-- <li>
-                            <nuxt-link to="/auth/login">
+                            <nuxt-link :to="localePath('/auth/login')">
                                 Login
                             </nuxt-link>
                         </li> -->
                         <li class="active">
-                            <nuxt-link to="/auth/register">
+                            <nuxt-link :to="localePath('/auth/register')">
                                 Enter your details to access the e-learning portal
                             </nuxt-link>
                         </li>
@@ -137,7 +137,7 @@ export default {
                 if(user.length){
                     this.setUserInCookie({...payload,username: user[0].username, id: user[0].id})
 
-                    this.$router.push('/tutorial');
+                    this.$router.push(this.localePath('/tutorial'));
                     this.loading = false;
                     return true
                 }
@@ -153,7 +153,7 @@ export default {
                     }
                     this.setUserInCookie(payload)
 
-                    this.$router.push('/tutorial');
+                    this.$router.push(this.localePath('/tutorial'));
                     this.loading = false;
                 } else {
                     this.loading = false;

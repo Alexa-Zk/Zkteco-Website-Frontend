@@ -275,7 +275,7 @@ export default {
     },
     methods: {
         goBack() {
-            this.$router.push('/biotime.africa');
+            this.$router.push(this.localePath('/biotime.africa'));
         },
         switchDuration(value) {
             this.period = value;

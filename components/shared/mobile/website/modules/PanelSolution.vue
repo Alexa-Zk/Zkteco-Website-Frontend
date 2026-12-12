@@ -3,7 +3,7 @@
         <div class="ps-panel__header">
             <h3>Solutions</h3>
             <a
-                href="/product"
+                :href="localePath('/product')"
                 class="ps-panel__close"
                 @click.prevent="handleClosePanel"
             >
@@ -19,14 +19,14 @@
                     </content-placeholders>
                 </div>
                 <li v-for="category in solutionCategoriesAndSub">
-                    <nuxt-link :to="`/solution-categories/${category.slug}/`">{{
+                    <nuxt-link :to="localePath(`/solution-categories/${category.slug}/`)">{{
                         category.name
                     }}</nuxt-link>
                 </li>
 
                 <li>
                     <nuxt-link
-                        :to="`/biotime.africa/`"
+                        :to="localePath(`/biotime.africa/`)"
                         @click.prevent="handleClosePanel"
                     >
                         Biotime Africa
@@ -38,7 +38,7 @@
                     </a>
                 </li>
                 <li>
-                    <nuxt-link :to="`/africa-time-keeper`">
+                    <nuxt-link :to="localePath(`/africa-time-keeper`)">
                         Africa Time Keeper
                     </nuxt-link>
                 </li>

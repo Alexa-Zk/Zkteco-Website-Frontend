@@ -87,7 +87,7 @@
 
                                 <nuxt-link
                                     class="ps-btn-case-study"
-                                    :to="`/case-study/${item.slug}`"
+                                    :to="localePath(`/case-study/${item.slug}`)"
                                 >
                                     {{ item.title }}
                                 </nuxt-link>

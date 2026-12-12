@@ -6,7 +6,7 @@
                 <div class="ps-form--account">
                     <ul class="ps-tab-list">
                         <li class="active">
-                            <nuxt-link to="/auth/login">
+                            <nuxt-link :to="localePath('/auth/login')">
                                 Forget Password
                             </nuxt-link>
                         </li>
@@ -114,7 +114,7 @@ export default {
     },
    
     methods: {
-        goToLogin() {this.$router.push("/auth/login")},
+        goToLogin() {this.$router.push(this.localePath("/auth/login"))},
         async handleSubmit() {
             this.$v.$touch();
             if (!this.$v.$invalid) {

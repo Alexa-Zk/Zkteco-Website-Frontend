@@ -4,7 +4,7 @@
         <div class="ps-product__meta">
             <p>
                 Categories:
-                <nuxt-link to="/store/shop">
+                <nuxt-link :to="localePath('/store/shop')">
                     <a class="ml-2 text-capitalize">
                         {{ product.categories[0].name }}
                     </a>

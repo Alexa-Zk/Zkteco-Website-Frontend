@@ -12,7 +12,7 @@
                             <menu-categories />
                         </div>
                     </div>
-                    <nuxt-link to="/home/market-place-3" class="ps-logo">
+                    <nuxt-link :to="localePath('/home/market-place-3')" class="ps-logo">
                         <!-- <img src="~/static/img/logo_light.png" alt="martfury" /> -->
                     </nuxt-link>
                 </div>
@@ -40,12 +40,12 @@
                 <div class="navigation__right">
                     <ul class="menu menu--recent-view">
                         <li class="menu-item-has-children">
-                            <nuxt-link to="/page/blank">
+                            <nuxt-link :to="localePath('/page/blank')">
                                 Your Recently Viewed
                             </nuxt-link>
                             <div class="navigation__recent-products">
                                 <p>
-                                    <nuxt-link to="/page/blank">
+                                    <nuxt-link :to="localePath('/page/blank')">
                                         See all your recently viewed items
                                     </nuxt-link>
                                 </p>
@@ -54,12 +54,12 @@
                     </ul>
                     <ul class="navigation__extra">
                         <li>
-                            <nuxt-link to="/vendor/become-a-vendor">
+                            <nuxt-link :to="localePath('/vendor/become-a-vendor')">
                                 Sell on Martfury
                             </nuxt-link>
                         </li>
                         <li>
-                            <nuxt-link to="/account/order-tracking">
+                            <nuxt-link :to="localePath('/account/order-tracking')">
                                 Tract your order
                             </nuxt-link>
                         </li>

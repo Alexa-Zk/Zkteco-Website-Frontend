@@ -12,27 +12,27 @@
                                     </h4>
                                     <ul class="ps-list--link">
                                         <li>
-                                            <nuxt-link to="/page/blank">
+                                            <nuxt-link :to="localePath('/page/blank')">
                                                 <a>Policy</a>
                                             </nuxt-link>
                                         </li>
                                         <li>
-                                            <nuxt-link to="/page/blank">
+                                            <nuxt-link :to="localePath('/page/blank')">
                                                 <a>Term & Condition</a>
                                             </nuxt-link>
                                         </li>
                                         <li>
-                                            <nuxt-link to="/page/blank">
+                                            <nuxt-link :to="localePath('/page/blank')">
                                                 <a>Shipping</a>
                                             </nuxt-link>
                                         </li>
                                         <li>
-                                            <nuxt-link to="/page/blank">
+                                            <nuxt-link :to="localePath('/page/blank')">
                                                 <a>Return</a>
                                             </nuxt-link>
                                         </li>
                                         <li>
-                                            <nuxt-link to="/page/faqs">
+                                            <nuxt-link :to="localePath('/page/faqs')">
                                                 <a>FAQs</a>
                                             </nuxt-link>
                                         </li>
@@ -44,22 +44,22 @@
                                     <h4 class="widget-title">Company</h4>
                                     <ul class="ps-list--link">
                                         <li>
-                                            <nuxt-link to="/page/about-us">
+                                            <nuxt-link :to="localePath('/page/about-us')">
                                                 <a>About Us</a>
                                             </nuxt-link>
                                         </li>
                                         <li>
-                                            <nuxt-link to="/product/affiliate">
+                                            <nuxt-link :to="localePath('/product/affiliate')">
                                                 <a>Affilate</a>
                                             </nuxt-link>
                                         </li>
                                         <li>
-                                            <nuxt-link to="/page/blank">
+                                            <nuxt-link :to="localePath('/page/blank')">
                                                 <a>Career</a>
                                             </nuxt-link>
                                         </li>
                                         <li>
-                                            <nuxt-link to="/page/contact-us">
+                                            <nuxt-link :to="localePath('/page/contact-us')">
                                                 <a>Contact</a>
                                             </nuxt-link>
                                         </li>
@@ -71,22 +71,22 @@
                                     <h4 class="widget-title">Bussiness</h4>
                                     <ul class="ps-list--link">
                                         <li>
-                                            <nuxt-link to="/blog">
+                                            <nuxt-link :to="localePath('/blog')">
                                                 <a>Our Press</a>
                                             </nuxt-link>
                                         </li>
                                         <li>
-                                            <nuxt-link to="/account/checkout">
+                                            <nuxt-link :to="localePath('/account/checkout')">
                                                 <a>Checkout</a>
                                             </nuxt-link>
                                         </li>
                                         <li>
-                                            <nuxt-link to="/account/login">
+                                            <nuxt-link :to="localePath('/account/login')">
                                                 <a>My account</a>
                                             </nuxt-link>
                                         </li>
                                         <li>
-                                            <nuxt-link to="/shop">
+                                            <nuxt-link :to="localePath('/shop')">
                                                 <a>Shop</a>
                                             </nuxt-link>
                                         </li>
@@ -145,7 +145,7 @@
                 <p>© 2020 Martfury. All Rights Reserved</p>
                 <p>
                     <span>We Using Safe Payment For:</span>
-                    <nuxt-link to="/page/blank">
+                    <nuxt-link :to="localePath('/page/blank')">
                         <a>
                             <img
                                 src="~/static/img/payment-method/1.jpg"
@@ -153,7 +153,7 @@
                             />
                         </a>
                     </nuxt-link>
-                    <nuxt-link to="/page/blank">
+                    <nuxt-link :to="localePath('/page/blank')">
                         <a>
                             <img
                                 src="~/static/img/payment-method/2.jpg"
@@ -161,7 +161,7 @@
                             />
                         </a>
                     </nuxt-link>
-                    <nuxt-link to="/page/blank">
+                    <nuxt-link :to="localePath('/page/blank')">
                         <a>
                             <img
                                 src="~/static/img/payment-method/3.jpg"
@@ -169,7 +169,7 @@
                             />
                         </a>
                     </nuxt-link>
-                    <nuxt-link to="/page/blank">
+                    <nuxt-link :to="localePath('/page/blank')">
                         <a>
                             <img
                                 src="~/static/img/payment-method/4.jpg"
@@ -177,7 +177,7 @@
                             />
                         </a>
                     </nuxt-link>
-                    <nuxt-link to="/page/blank">
+                    <nuxt-link :to="localePath('/page/blank')">
                         <a>
                             <img
                                 src="~/static/img/payment-method/5.jpg"

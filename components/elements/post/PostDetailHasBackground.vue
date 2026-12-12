@@ -69,7 +69,7 @@
             <div class="ps-post__footer">
                 <p class="ps-post__tags">
                     Tags:<a
-                        :href="`/news-center/categories/${category.id}`"
+                        :href="localePath(`/news-center/categories/${category.id}`)"
                         v-for="category in articles.categories"
                         :key="category.name"
                         >{{ category ? category.name : '' }}</a

@@ -6,10 +6,10 @@
         </p>
         <ul class="ps-list--link">
             <li>
-                <nuxt-link to="/website/page/legal">Legal Statement</nuxt-link>
+                <nuxt-link :to="localePath('/website/page/legal')">Legal Statement</nuxt-link>
             </li>
             <li>
-                <nuxt-link to="/website/page/privacy-policy">Privacy Policy</nuxt-link>
+                <nuxt-link :to="localePath('/website/page/privacy-policy')">Privacy Policy</nuxt-link>
             </li>
         </ul>
     </div>

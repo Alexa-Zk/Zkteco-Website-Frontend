@@ -4,32 +4,32 @@
             <h3><i class="icon-shirt"></i> Clothing & Appreal</h3>
             <ul>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Women
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Men
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Girl
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Boy
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Baby
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Accessories
                     </nuxt-link>
                 </li>
@@ -40,7 +40,7 @@
                 <div class="ps-carousel" v-swiper:mySwiper="swiperOption">
                     <div class="swiper-wrapper">
                         <div class="swiper-slide">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <img
                                     src="~/static/img/promotions/home-5/clothing-1.jpg"
                                     alt="martfury"
@@ -48,7 +48,7 @@
                             </nuxt-link>
                         </div>
                         <div class="swiper-slide">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <img
                                     src="~/static/img/promotions/home-5/clothing-2.jpg"
                                     alt="martfury"

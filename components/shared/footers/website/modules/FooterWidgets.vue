@@ -81,16 +81,16 @@
             </h4>
             <ul class="ps-list--link">
                 <li>
-                    <nuxt-link to="/about-us">About Us</nuxt-link>
+                    <nuxt-link :to="localePath('/about-us')">About Us</nuxt-link>
                 </li>
 
                 <li>
-                    <nuxt-link :to="`/experience-center`">
+                    <nuxt-link :to="localePath(`/experience-center`)">
                         Experience Center
                     </nuxt-link>
                 </li>
                 <!--li>
-                    <nuxt-link to="/careers">Careers</nuxt-link>
+                    <nuxt-link :to="localePath('/careers')">Careers</nuxt-link>
                 </li -->
             </ul>
         </aside>
@@ -100,7 +100,7 @@
             </h4>
             <ul class="ps-list--link">
                 <li v-for="item in categories" :key="item.slug">
-                    <nuxt-link :to="`/news-center/categories/${item.slug}/`">{{
+                    <nuxt-link :to="localePath(`/news-center/categories/${item.slug}/`)">{{
                         item.name
                     }}</nuxt-link>
                 </li>
@@ -112,7 +112,7 @@
             </h4>
             <ul class="ps-list--link">
                 <li v-for="item in solutionCategoriesAndSub" :key="item.slug">
-                    <nuxt-link :to="`/solution-categories/${item.slug}/`">{{
+                    <nuxt-link :to="localePath(`/solution-categories/${item.slug}/`)">{{
                         item.name
                     }}</nuxt-link>
                 </li>
@@ -124,29 +124,29 @@
             </h4>
             <ul class="ps-list--link">
                 <li>
-                    <nuxt-link to="/support/anti-counterfeiting"
+                    <nuxt-link :to="localePath('/support/anti-counterfeiting')"
                         >Anti-counterfeit Enquiry</nuxt-link
                     >
                 </li>
                 <li>
-                    <nuxt-link to="/support/download-center"
+                    <nuxt-link :to="localePath('/support/download-center')"
                         >Download Center</nuxt-link
                     >
                 </li>
                 <li>
-                    <nuxt-link to="/tutorial">E Learning Platforms</nuxt-link>
+                    <nuxt-link :to="localePath('/tutorial')">E Learning Platforms</nuxt-link>
                 </li>
                 <!--li>
-                    <nuxt-link to="/support/tickets">Support Tickets</nuxt-link>
+                    <nuxt-link :to="localePath('/support/tickets')">Support Tickets</nuxt-link>
                 </li-->
                 <li>
-                    <nuxt-link to="/support/after-sale">After Sales</nuxt-link>
+                    <nuxt-link :to="localePath('/support/after-sale')">After Sales</nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/support">FAQs</nuxt-link>
+                    <nuxt-link :to="localePath('/support')">FAQs</nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/software">Software</nuxt-link>
+                    <nuxt-link :to="localePath('/software')">Software</nuxt-link>
                 </li>
             </ul>
         </aside>
@@ -161,7 +161,7 @@
                     >
                 </li>
                 <li>
-                    <a href="/biotime.africa" target="_blank">Biotime</a>
+                    <a :href="localePath('/biotime.africa')" target="_blank">Biotime</a>
                 </li>
             </ul>
         </aside>

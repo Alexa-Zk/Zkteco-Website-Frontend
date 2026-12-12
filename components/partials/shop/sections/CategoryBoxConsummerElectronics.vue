@@ -4,12 +4,12 @@
             <h3>Consumer Electronics</h3>
             <ul>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         New Arrivals
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Best Sellers
                     </nuxt-link>
                 </li>
@@ -29,7 +29,7 @@
                 } else {
                 return (
                 <div class="ps-block__item" key={category.text}>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         <a class="ps-block__overlay"></a>
                     </nuxt-link>
                     <img src={category.imagePath} alt="martfury" />

@@ -1,6 +1,6 @@
 <template lang="pug">
     span.menu-item__content(:class="menuItem.subMenu ? 'menu-item-has-children': ''" @click.prevent="handleClosePanel")
-        nuxt-link(:to="menuItem.url") {{menuItem.text }}
+        nuxt-link(:to="localePath(menuItem.url)") {{menuItem.text }}
         span.sub-toggle
         ul(v-if="menuItem.subMenu" :class="menuItem.subMenuClassName")
             li(v-for="subMenuItem, index in menuItem.subMenu" :key="index")

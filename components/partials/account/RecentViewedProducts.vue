@@ -55,7 +55,7 @@
                                     </p>
                                 </div>
                                 <nuxt-link
-                                    :to="`/store/account/orders/${order.id}`"
+                                    :to="localePath(`/store/account/orders/${order.id}`)"
                                     class="ps-orders__more"
                                 >
                                     See Details

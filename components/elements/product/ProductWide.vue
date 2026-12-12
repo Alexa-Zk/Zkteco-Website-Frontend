@@ -1,7 +1,7 @@
 <template lang="html">
     <div class="ps-product ps-product--wide" v-if="product">
         <div class="ps-product__thumbnail">
-            <nuxt-link :to="`/product/${product.id}/`">
+            <nuxt-link :to="localePath(`/product/${product.id}/`)">
                 <img
                     :src="product.images[0].src"
                     alt="martfury"
@@ -11,14 +11,14 @@
         <div class="ps-product__container">
             <div class="ps-product__content">
                 <nuxt-link
-                    :to="`/product/${product.id}/`"
+                    :to="localePath(`/product/${product.id}/`)"
                     class="ps-product__title"
                 >
                     {{ product.name }}
                 </nuxt-link>
                 <p class="ps-product__vendor">
                     Sold by:
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         {{ product.categories[0].name }}
                     </nuxt-link>
                 </p>

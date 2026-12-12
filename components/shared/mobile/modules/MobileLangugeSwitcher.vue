@@ -39,7 +39,7 @@ export default {
         selectedLocale() {
             return this.languages.find(
                 item => item.code === this.currentLocale
-            );
+            ) || this.languages[0];
         }
     },
     data() {
@@ -49,14 +49,24 @@ export default {
                     id: 1,
                     code: 'en',
                     image: '/img/flag/en.png',
-                    text: 'English'
+                    text: 'English',
+                    name: 'English'
+                },
+                {
+                    id: 2,
+                    code: 'fr',
+                    image: '/img/flag/fr.png',
+                    text: 'Français',
+                    name: 'Français'
                 },
             ]
         };
     },
     methods: {
         handleSwitchLanguage(locale) {
-            this.$router.push(this.switchLocalePath(locale));
+            if (locale !== this.currentLocale) {
+                this.$router.push(this.switchLocalePath(locale));
+            }
         }
     }
 };

@@ -4,12 +4,12 @@
             <h3>Home, Garden & Kitchen</h3>
             <ul>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         New Arrivals
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Best Seller
                     </nuxt-link>
                 </li>

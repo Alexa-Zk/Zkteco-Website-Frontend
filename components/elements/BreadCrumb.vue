@@ -4,7 +4,7 @@
             <ul class="breadcrumb">
                 <template v-for="item in breadcrumb">
                     <li v-if="item.url" :key="item.text">
-                        <nuxt-link :to="item.url">
+                        <nuxt-link :to="localePath(item.url)">
                             {{ item.text }}
                         </nuxt-link>
                     </li>

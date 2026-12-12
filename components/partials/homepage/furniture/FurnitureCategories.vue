@@ -8,7 +8,7 @@
                 <div class="row">
                     <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6 col-6 ">
                         <div class="ps-block--category">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <a></a>
                             </nuxt-link>
                             <img
@@ -20,7 +20,7 @@
                     </div>
                     <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6 col-6 ">
                         <div class="ps-block--category">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <a></a>
                             </nuxt-link>
                             <img
@@ -32,7 +32,7 @@
                     </div>
                     <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6 col-6 ">
                         <div class="ps-block--category">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <a></a>
                             </nuxt-link>
                             <img
@@ -44,7 +44,7 @@
                     </div>
                     <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6 col-6 ">
                         <div class="ps-block--category">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <a></a>
                             </nuxt-link>
                             <img
@@ -56,7 +56,7 @@
                     </div>
                     <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6 col-6 ">
                         <div class="ps-block--category">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <a></a>
                             </nuxt-link>
                             <img
@@ -68,7 +68,7 @@
                     </div>
                     <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6 col-6 ">
                         <div class="ps-block--category">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <a></a>
                             </nuxt-link>
                             <img
@@ -80,7 +80,7 @@
                     </div>
                     <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6 col-6 ">
                         <div class="ps-block--category">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <a></a>
                             </nuxt-link>
                             <img
@@ -92,7 +92,7 @@
                     </div>
                     <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6 col-6 ">
                         <div class="ps-block--category">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <a></a>
                             </nuxt-link>
                             <img
@@ -104,7 +104,7 @@
                     </div>
                     <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6 col-6 ">
                         <div class="ps-block--category">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <a></a>
                             </nuxt-link>
                             <img
@@ -116,7 +116,7 @@
                     </div>
                     <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6 col-6 ">
                         <div class="ps-block--category">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <a></a>
                             </nuxt-link>
                             <img
@@ -128,7 +128,7 @@
                     </div>
                     <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6 col-6 ">
                         <div class="ps-block--category">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <a></a>
                             </nuxt-link>
                             <img
@@ -140,7 +140,7 @@
                     </div>
                     <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6 col-6 ">
                         <div class="ps-block--category">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <a></a>
                             </nuxt-link>
                             <img

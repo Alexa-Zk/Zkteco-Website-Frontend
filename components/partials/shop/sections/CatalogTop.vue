@@ -14,7 +14,7 @@
                                     :class="catalog.extraClass"
                                     :key="index"
                                 >
-                                    <nuxt-link to="/shop">
+                                    <nuxt-link :to="localePath('/shop')">
                                         {{ catalog.text }}
                                     </nuxt-link>
                                     <ul class="{catalog.subClass}">
@@ -23,14 +23,14 @@
                                             :class="item.text"
                                             :key="item.text"
                                         >
-                                            <nuxt-link to="/shop">
+                                            <nuxt-link :to="localePath('/shop')">
                                                 {{ item.text }}
                                             </nuxt-link>
                                         </li>
                                     </ul>
                                 </li>
                                 <li v-else>
-                                    <nuxt-link to="/shop">
+                                    <nuxt-link :to="localePath('/shop')">
                                         {{ catalog.text }}
                                     </nuxt-link>
                                 </li>
@@ -53,7 +53,7 @@
                                         v-for="link in category.links"
                                         :key="link"
                                     >
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             {{ link }}
                                         </nuxt-link>
                                     </li>

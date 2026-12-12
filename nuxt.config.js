@@ -200,6 +200,7 @@ export default {
     },
 
     i18n: {
+        strategy: 'prefix_except_default',
         locales: [
             {
                 code: 'en',

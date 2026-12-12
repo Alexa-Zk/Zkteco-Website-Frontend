@@ -111,7 +111,7 @@ export default {
             });
             setTimeout(
                 function() {
-                    this.$router.push('/store/account/checkout');
+                    this.$router.push(this.localePath('/store/account/checkout'));
                 }.bind(this),
                 500
             );

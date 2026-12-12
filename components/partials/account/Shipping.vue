@@ -12,7 +12,7 @@
                                 <figure>
                                     <small>Contact</small>
                                     <p>{{ personalDetails.email }}</p>
-                                    <nuxt-link to="/store/account/checkout">
+                                    <nuxt-link :to="localePath('/store/account/checkout')">
                                         <a>Change</a>
                                     </nuxt-link>
                                 </figure>
@@ -22,7 +22,7 @@
                                         {{ personalDetails.address }}
                                         {{ personalDetails.apartment }}
                                     </p>
-                                    <nuxt-link to="/store/account/checkout">
+                                    <nuxt-link :to="localePath('/store/account/checkout')">
                                         <a>Change</a>
                                     </nuxt-link>
                                 </figure>
@@ -53,14 +53,14 @@
                                 </figure>
                             </div>
                             <div class="ps-block__footer">
-                                <nuxt-link to="/store/account/checkout">
+                                <nuxt-link :to="localePath('/store/account/checkout')">
                                     <a>
                                         <i class="icon-arrow-left mr-2"></i>
                                         Return to information
                                     </a>
                                 </nuxt-link>
                                 <nuxt-link
-                                    to="/store/account/payment"
+                                    :to="localePath('/store/account/payment')"
                                     class="ps-btn"
                                 >
                                     Continue to payment

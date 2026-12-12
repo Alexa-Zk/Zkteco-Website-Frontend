@@ -44,7 +44,7 @@ export default {
                 this.$store.commit('product/setProducts', products[0].product);
                 this.$store.commit('product/setTotalProducts', products[0].product.length);
                 this.$store.commit('product/setTotal', products[0].product.length);
-                await this.$router.push(url);
+                await this.$router.push(this.localePath(url));
                 this.handleClosePanel()
             } else {      
                 let params = {

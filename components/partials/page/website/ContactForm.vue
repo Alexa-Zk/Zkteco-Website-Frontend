@@ -74,10 +74,10 @@
                         <template v-slot:label>
                             <div class="agreement_link">
                                 I have read and agree to
-                                <a target="_blank" href="/website/page/privacy-policy" @click.stop>
+                                <a target="_blank" :href="localePath('/website/page/privacy-policy')" @click.stop>
                                     Membership Registration Agreement
                                 </a>,
-                                <a target="_blank" href="/website/page/privacy-policy" @click.stop>
+                                <a target="_blank" :href="localePath('/website/page/privacy-policy')" @click.stop>
                                     Privacy Policy
                                 </a>
                             

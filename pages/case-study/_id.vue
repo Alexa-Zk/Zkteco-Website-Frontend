@@ -2,13 +2,11 @@
     <div class="ps-page--single">
         <case-study-banner :formatted="formattedSingleCaseStudies" />
         <nav class="case-study-nav">
-            <nuxt-link :to="`/case-study`"> Case Studies</nuxt-link>
+            <nuxt-link :to="localePath(`/case-study`)"> Case Studies</nuxt-link>
             <nuxt-link :to="`#related_product`"> Related Products</nuxt-link>
             <nuxt-link
                 v-if="caseStudies"
-                :to="
-                    `/case-study?slug=${caseStudies[0].case_study_categories[0].slug}`
-                "
+                :to="localePath(`/case-study?slug=${caseStudies[0].case_study_categories[0].slug}`)"
             >
                 Related Solution</nuxt-link
             >

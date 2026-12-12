@@ -76,7 +76,7 @@
                             <div class="table-responsive">
                                 <!-- <TableInvoice :products="invoiceProducts" /> -->
                             </div>
-                            <nuxt-link to="/store/account/invoices">
+                            <nuxt-link :to="localePath('/store/account/invoices')">
                                 <a class="ps-btn ps-btn--sm ">
                                     Back to invoices
                                 </a>

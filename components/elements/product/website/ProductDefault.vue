@@ -1,7 +1,7 @@
 <template lang="html">
     <div class="ps-product">
         <div class="ps-product__thumbnail" v-if="product">
-            <nuxt-link :to="`/product/${product.slug}/`">
+            <nuxt-link :to="localePath(`/product/${product.slug}/`)">
                 <img
                     class="lazyload"
                     :data-src="product.images[0].url"
@@ -42,7 +42,7 @@
             </nuxt-link>
             <div class="ps-product__content">
                 <nuxt-link
-                    :to="`/product/${product.slug}/`"
+                    :to="localePath(`/product/${product.slug}/`)"
                     class="ps-product__title"
                 >
                     {{ product.name }}
@@ -50,7 +50,7 @@
             </div>
             <div class="ps-product__content hover">
                 <p class="ps-product__price sale">
-                    <nuxt-link :to="`/product/${product.slug}/`">
+                    <nuxt-link :to="localePath(`/product/${product.slug}/`)">
                         <span class="ps-product__title">Learn More</span>
                     </nuxt-link>
                 </p>
@@ -105,7 +105,7 @@ export default {
     }),
     methods: {
         handleAddToCart() {
-            this.$router.push('/store/shop');
+            this.$router.push(this.localePath('/store/shop'));
         }
     }
 };

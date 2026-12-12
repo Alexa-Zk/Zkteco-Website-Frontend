@@ -4,7 +4,7 @@
         <div class="header__top">
             <div class="ps-container">
                 <div class="header__left">
-                    <nuxt-link to="/" class="ps-logo">
+                    <nuxt-link :to="localePath('/')" class="ps-logo">
                         <img
                             loading="lazy"
                             src="/img/zkteco-logo1.png"
@@ -65,7 +65,7 @@ export default {
     methods: {
         submitQuery() {
             if (this.searchText !== null || this.searchText !== '') {
-                this.$router.push(`/website/search?keyword=${this.searchText}`);
+                this.$router.push(this.localePath(`/website/search?keyword=${this.searchText}`));
             }
         }
     }

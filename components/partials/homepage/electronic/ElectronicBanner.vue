@@ -6,7 +6,7 @@
                     <div class="swiper-wrapper">
                         <div class="swiper-slide">
                             <div class="ps-banner">
-                                <nuxt-link to="/shop">
+                                <nuxt-link :to="localePath('/shop')">
                                     <img
                                         src="~/static/img/slider/home-7/1.jpg"
                                         alt="martfury"
@@ -16,7 +16,7 @@
                         </div>
                         <div class="swiper-slide">
                             <div class="ps-banner">
-                                <nuxt-link to="/shop">
+                                <nuxt-link :to="localePath('/shop')">
                                     <img
                                         src="~/static/img/slider/home-7/2.jpg"
                                         alt="martfury"
@@ -26,7 +26,7 @@
                         </div>
                         <div class="swiper-slide">
                             <div class="ps-banner">
-                                <nuxt-link to="/shop">
+                                <nuxt-link :to="localePath('/shop')">
                                     <img
                                         src="~/static/img/slider/home-7/3.jpg"
                                         alt="martfury"
@@ -50,13 +50,13 @@
                 </div>
             </div>
             <div class="ps-section__right">
-                <nuxt-link to="/shop" class="ps-collection">
+                <nuxt-link :to="localePath('/shop')" class="ps-collection">
                     <img
                         src="~/static/img/slider/home-7/promotion-1.jpg"
                         alt="martfury"
                     />
                 </nuxt-link>
-                <nuxt-link to="/shop" class="ps-collection">
+                <nuxt-link :to="localePath('/shop')" class="ps-collection">
                     <img
                         src="~/static/img/slider/home-7/promotion-2.jpg"
                         alt="martfury"

@@ -111,9 +111,9 @@ export default {
                 parseJSON: true
             });
             if (tokenForDownloads) {
-                this.$router.push('/support/project-consultation');
+                this.$router.push(this.localePath('/support/project-consultation'));
             } else {
-                this.$router.push('/auth/login');
+                this.$router.push(this.localePath('/auth/login'));
             }
         }
     },

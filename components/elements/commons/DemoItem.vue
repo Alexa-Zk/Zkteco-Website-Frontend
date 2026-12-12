@@ -1,12 +1,12 @@
 <template lang="html">
     <div class="ps-block--demo-item">
         <div class="ps-block__thumbnail">
-            <nuxt-link :to="demo.url">
+            <nuxt-link :to="localePath(demo.url)">
                 <img :src="demo.thumbnail" />
             </nuxt-link>
         </div>
         <div class="ps-block__content">
-            <nuxt-link :to="demo.url">
+            <nuxt-link :to="localePath(demo.url)">
                 {{ demo.text }}
             </nuxt-link>
         </div>

@@ -14,7 +14,7 @@
                                 </h1>
                             </div>
                             <div class="ps-banner">
-                                <nuxt-link to="/promotions">
+                                <nuxt-link :to="localePath('/promotions')">
                                     <img
                                         src="~/static/img/website/promo.png"
                                         alt="Easter Promotion ZKTeco"

@@ -12,7 +12,7 @@
                             <menu-categories />
                         </div>
                     </div>
-                    <nuxt-link to="/home/organic" class="ps-logo">
+                    <nuxt-link :to="localePath('/home/organic')" class="ps-logo">
                         <img
                             src="~/static/img/logo-organic.png"
                             alt="martfury"

@@ -10,11 +10,11 @@
                         <p>
                             The store section is still under construction.
                             Perhaps take a look at our list of
-                            <nuxt-link to="/product">
+                            <nuxt-link :to="localePath('/product')">
                                 Products
                             </nuxt-link>
                             or go back to our home page
-                            <nuxt-link to="/">
+                            <nuxt-link :to="localePath('/')">
                                 Homepage
                             </nuxt-link>
                         </p>

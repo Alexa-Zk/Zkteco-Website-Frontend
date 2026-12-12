@@ -255,7 +255,7 @@
 
                                                 <a
                                                     target="_blank"
-                                                    href="/website/page/privacy-policy"
+                                                    :href="localePath('/website/page/privacy-policy')"
                                                     @click.stop
                                                 >
                                                     Privacy Policy
@@ -440,7 +440,7 @@ export default {
                     this.snackbar = true;
 
                     setTimeout(() => {
-                        this.$router.push('/');
+                        this.$router.push(this.localePath('/'));
                         //this.resetForm();
                     }, 3002);
                 } else {
@@ -478,7 +478,7 @@ export default {
         if (tokenForDownloads) {
             return true;
         } else {
-            this.$router.push('/auth/login');
+            this.$router.push(this.localePath('/auth/login'));
         }
     }
 };

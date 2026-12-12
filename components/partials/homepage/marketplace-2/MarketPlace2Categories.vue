@@ -18,27 +18,27 @@
                                 <h4>Electronics</h4>
                                 <ul>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             TV Televisions
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Air Conditioners
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Washing Machines
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Audio & Theaters
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Audio & Theaters
                                         </nuxt-link>
                                     </li>
@@ -58,27 +58,27 @@
                                 <h4>Clothings</h4>
                                 <ul>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Office Electronics
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Womens
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Mens
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Bags & Backpacks
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Accessories
                                         </nuxt-link>
                                     </li>
@@ -98,27 +98,27 @@
                                 <h4>Computers</h4>
                                 <ul>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Desktop PC
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Laptop
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             PC Gaming
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Storage & Memory
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             PC Components
                                         </nuxt-link>
                                     </li>
@@ -138,27 +138,27 @@
                                 <h4>Home & Kitchen</h4>
                                 <ul>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Funitures
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Decor
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Cookwares
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Utensil & Gadgets
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Garden Tools
                                         </nuxt-link>
                                     </li>
@@ -178,27 +178,27 @@
                                 <h4>Healthy & Beauty</h4>
                                 <ul>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Makeup
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Skin Care
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Hair Care
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Tools & Equipments
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Perfurmes
                                         </nuxt-link>
                                     </li>
@@ -218,27 +218,27 @@
                                 <h4>Jewelry & Watch</h4>
                                 <ul>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Pendant
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Necklace
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Watch
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Bracelets
                                         </nuxt-link>
                                     </li>
                                     <li>
-                                        <nuxt-link to="/shop">
+                                        <nuxt-link :to="localePath('/shop')">
                                             Accessories
                                         </nuxt-link>
                                     </li>

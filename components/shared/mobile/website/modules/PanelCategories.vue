@@ -3,7 +3,7 @@
         <div class="ps-panel__header">
             <h3>Categores</h3>
             <a
-                href="/product"
+                :href="localePath('/product')"
                 class="ps-panel__close"
                 @click.prevent="handleClosePanel"
             >
@@ -19,7 +19,7 @@
                     </content-placeholders>
                 </div>
                 <li v-for="category in categoryAndSubCategories">
-                    <nuxt-link :to="`/product-categories/${category.slug}`">{{
+                    <nuxt-link :to="localePath(`/product-categories/${category.slug}`)">{{
                         category.name
                     }}</nuxt-link>
                 </li>
@@ -33,7 +33,7 @@
                         <template v-slot:activator>
                             <v-list-item-content>
                                 <nuxt-link
-                                    :to="`/product-categories/${category.slug}/`"
+                                    :to="localePath(`/product-categories/${category.slug}/`)"
                                     @click="handleClosePanel"
                                 >
                                     {{ category.name }}

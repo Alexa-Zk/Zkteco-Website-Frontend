@@ -6,12 +6,12 @@
                 <div class="ps-form--account">
                     <ul class="ps-tab-list">
                         <li class="active">
-                            <nuxt-link to="/auth/login">
+                            <nuxt-link :to="localePath('/auth/login')">
                                 Login
                             </nuxt-link>
                         </li>
                         <li>
-                            <nuxt-link to="/auth/register">
+                            <nuxt-link :to="localePath('/auth/register')">
                                 Register
                             </nuxt-link>
                         </li>
@@ -55,7 +55,7 @@
                                                 I have read and agree to
                                                 <a
                                                     target="_blank"
-                                                    href="/website/page/privacy-policy"
+                                                    :href="localePath('/website/page/privacy-policy')"
                                                     @click.stop
                                                 >
                                                     Membership Registration
@@ -63,7 +63,7 @@
                                                 >,
                                                 <a
                                                     target="_blank"
-                                                    href="/website/page/privacy-policy"
+                                                    :href="localePath('/website/page/privacy-policy')"
                                                     @click.stop
                                                 >
                                                     Privacy Policy
@@ -73,7 +73,7 @@
                                     </v-checkbox>
                                 </div-->
                                 <div class="form-group forget-link">
-                                    <nuxt-link to="/auth/forget-password"
+                                    <nuxt-link :to="localePath('/auth/forget-password')"
                                         >forgot password?</nuxt-link
                                     >
                                 </div>
@@ -178,7 +178,7 @@ export default {
                     const getLocationHistory = localStorage.getItem(
                         'NAVIGATION_HISTORY'
                     );
-                    this.$router.push(getLocationHistory);
+                    this.$router.push(this.localePath(getLocationHistory));
                     this.loading = false;
                 } else {
                     this.loading = false;

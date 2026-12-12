@@ -121,7 +121,7 @@ export default {
             }
         },
         closedPaymentModal() {
-            this.$router.push('/store/shop');
+            this.$router.push(this.localePath('/store/shop'));
         },
         generateReference() {
             let date = new Date();
@@ -180,7 +180,7 @@ export default {
                         'product/clearAllCartState',
                         payload
                     );
-                    this.$router.push('/store/shop');
+                    this.$router.push(this.localePath('/store/shop'));
                 } else {
                     return;
                 }

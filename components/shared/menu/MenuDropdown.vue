@@ -1,6 +1,6 @@
 <template>
     <li class=" menu-item-has-children dropdown">
-        <!-- <nuxt-link :to="menuData.url">
+        <!-- <nuxt-link :to="localePath(menuData.url)">
             {{ menuData.text }}
         </nuxt-link>
         <ul v-if="menuData.subMenu" class="sub-menu">

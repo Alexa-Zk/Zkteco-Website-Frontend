@@ -8,7 +8,7 @@
                 <table-shopping-cart v-if="cartProducts !== null" />
                 <p v-else>Cart empty</p>
                 <div class="ps-section__cart-actions">
-                    <nuxt-link to="/shop" class="ps-btn">
+                    <nuxt-link :to="localePath('/shop')" class="ps-btn">
                         <i class="icon-arrow-left mr-2"></i>
                         Back to Shop
                     </nuxt-link>
@@ -50,7 +50,7 @@
                                     >
                                         <span class="ps-block__estimate">
                                             <nuxt-link
-                                                :to="`/store/product/${product.id}`"
+                                                :to="localePath(`/store/product/${product.id}`)"
                                                 class="ps-product__title"
                                             >
                                                 {{ product.name }}
@@ -68,7 +68,7 @@
                             </div>
                         </div>
                         <nuxt-link
-                            to="/store/account/checkout"
+                            :to="localePath('/store/account/checkout')"
                             class="ps-btn ps-btn--fullwidth"
                         >
                             Proceed to checkout

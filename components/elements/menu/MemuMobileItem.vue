@@ -4,11 +4,11 @@
             v-list-group(v-if="menuItem.subMenu" no-action)
                 template(v-slot:activator)
                     v-list-item-title(@click.prevent="handleClosePanel")
-                        nuxt-link(:to="menuItem.url" class="menu__item") {{ menuItem.text }}
+                        nuxt-link(:to="localePath(menuItem.url)" class="menu__item") {{ menuItem.text }}
                 v-list-item
                     menuItem(:menu="menuItem.subMenu")
             v-list-item(v-else @click.prevent="handleClosePanel")
-                nuxt-link(:to="menuItem.url" class="menu__item") {{ menuItem.text }}
+                nuxt-link(:to="localePath(menuItem.url)" class="menu__item") {{ menuItem.text }}
 
 </template>
 

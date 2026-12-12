@@ -21,7 +21,7 @@
             <div class="widget__content">
                 <ul>
                     <li v-for="category in blogCategories" :key="category.id">
-                        <nuxt-link to="/blog">
+                        <nuxt-link :to="localePath('/blog')">
                             {{ category.text }}
                         </nuxt-link>
                     </li>
@@ -31,7 +31,7 @@
         <aside class="widget widget--blog widget--recent-post">
             <h3 class="widget__title">Recent Posts</h3>
             <div class="widget__content">
-                <nuxt-link v-for="post in posts" to="/post/1" :key="post.id">
+                <nuxt-link v-for="post in posts" :to="localePath('/post/1')" :key="post.id">
                     {{ post.title }}
                 </nuxt-link>
             </div>
@@ -40,38 +40,38 @@
             <h3 class="widget__title">Recent Comments</h3>
             <div class="widget__content">
                 <p>
-                    <nuxt-link to="/blog" class="author">
+                    <nuxt-link :to="localePath('/blog')" class="author">
                         drfurion
                     </nuxt-link>
                     on
-                    <nuxt-link to="/blog">
+                    <nuxt-link :to="localePath('/blog')">
                         Dashboard
                     </nuxt-link>
                 </p>
                 <p>
-                    <nuxt-link to="/blog" class="author">
+                    <nuxt-link :to="localePath('/blog')" class="author">
                         logan
                     </nuxt-link>
                     on
-                    <nuxt-link to="/blog">
+                    <nuxt-link :to="localePath('/blog')">
                         Rayban Rounded Sunglass Brown Color
                     </nuxt-link>
                 </p>
                 <p>
-                    <nuxt-link to="/blog" class="author">
+                    <nuxt-link :to="localePath('/blog')" class="author">
                         logan
                     </nuxt-link>
                     on
-                    <nuxt-link to="/blog">
+                    <nuxt-link :to="localePath('/blog')">
                         Sound Intone I65 Earphone White Version
                     </nuxt-link>
                 </p>
                 <p>
-                    <nuxt-link to="/blog" class="author">
+                    <nuxt-link :to="localePath('/blog')" class="author">
                         logan
                     </nuxt-link>
                     on
-                    <nuxt-link to="/blog">
+                    <nuxt-link :to="localePath('/blog')">
                         Sleeve Linen Blend Caro Pane Shirt
                     </nuxt-link>
                 </p>
@@ -83,7 +83,7 @@
             <div class="widget__content">
                 <nuxt-link
                     v-for="category in blogCategories"
-                    to="/blog"
+                    :to="localePath('/blog')"
                     key="category.id"
                 >
                     {{ category.text }}

@@ -1,6 +1,6 @@
 <template>
     <li class=" menu-item-has-children has-mega-menu">
-        <nuxt-link to="/product">
+        <nuxt-link :to="localePath('/product')">
             Products
         </nuxt-link>
         <div class="mega-menu">
@@ -16,7 +16,7 @@
                 :key="item.id"
             >
                 <h4>
-                    <nuxt-link :to="`/product-categories/${item.slug}/`">
+                    <nuxt-link :to="localePath(`/product-categories/${item.slug}/`)">
                         {{ item.name }}
                     </nuxt-link>
                     <i class="icon-chevron-right"></i>
@@ -26,7 +26,7 @@
                         v-for="subItem in item.product_sub_categories"
                         :key="subItem.id"
                     >
-                        <nuxt-link :to="`/sub-categories/${subItem.slug}/`">
+                        <nuxt-link :to="localePath(`/sub-categories/${subItem.slug}/`)">
                             {{ subItem.name }}
                         </nuxt-link>
                     </li>

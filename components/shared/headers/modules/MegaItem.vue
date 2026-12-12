@@ -1,7 +1,7 @@
 <template lang="pug">
     ul.menu--mega-item
         li(v-for="item in menuData")
-            nuxt-link(:to="item.url") {{ item.text }}
+            nuxt-link(:to="localePath(item.url)") {{ item.text }}
 
 </template>
 

@@ -4,7 +4,7 @@
             <div class="row">
                 <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-12" v-for="image in images.mid_page_images"
                     :key="image.id">
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         <a class="ps-collection">
                             <img
                                 :src="image.image[0].url" :alt="image.name"

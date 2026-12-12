@@ -1,6 +1,6 @@
 <template lang="html">
     <div class="header__actions">
-        <nuxt-link to="/account/wishlist" class="header__extra">
+        <nuxt-link :to="localePath('/account/wishlist')" class="header__extra">
             <i class="icon-heart"></i>
             <span>
                 <i>0</i>
@@ -12,10 +12,10 @@
                 <i class="icon-user"></i>
             </div>
             <div class="ps-block__right">
-                <nuxt-link to="/account/login">
+                <nuxt-link :to="localePath('/account/login')">
                     Login
                 </nuxt-link>
-                <nuxt-link to="/account/register">
+                <nuxt-link :to="localePath('/account/register')">
                     Register
                 </nuxt-link>
             </div>

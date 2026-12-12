@@ -3,7 +3,7 @@
         <div class="navigation__content">
             <!-- <a
                 class="navigation__item"
-                href="/"
+                :href="localePath('/')"
                 
             >
                 <i class="icon-link2"></i>

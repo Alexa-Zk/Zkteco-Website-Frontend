@@ -4,27 +4,27 @@
             <h3><i class="icon-laundry"></i> Consumer Electronic</h3>
             <ul>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         TV Televisions
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Air Conditioner
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Washing Machine
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Refrigerator
                     </nuxt-link>
                 </li>
                 <li>
-                    <nuxt-link to="/shop">
+                    <nuxt-link :to="localePath('/shop')">
                         Microwave
                     </nuxt-link>
                 </li>
@@ -35,7 +35,7 @@
                 <div class="ps-carousel" v-swiper:mySwiper="swiperOption">
                     <div class="swiper-wrapper">
                         <div class="swiper-slide">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <img
                                     src="~/static/img/promotions/home-5/electronic-1.jpg"
                                     alt="martfury"
@@ -43,7 +43,7 @@
                             </nuxt-link>
                         </div>
                         <div class="swiper-slide">
-                            <nuxt-link to="/shop">
+                            <nuxt-link :to="localePath('/shop')">
                                 <img
                                     src="~/static/img/promotions/home-5/electronic-2.jpg"
                                     alt="martfury"

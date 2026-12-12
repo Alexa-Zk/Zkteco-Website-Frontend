@@ -12,7 +12,7 @@
                 <h4>{{ item.name }}</h4>
                 <!-- <ul class="mega-menu__list">
                     <li v-for="subItem in item.megaItems" :key="subItem.text">
-                        <nuxt-link :to="subItem.url">
+                        <nuxt-link :to="localePath(subItem.url)">
                             {{ subItem.text }}
                         </nuxt-link>
                     </li>

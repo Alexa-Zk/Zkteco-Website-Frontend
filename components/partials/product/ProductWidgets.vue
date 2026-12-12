@@ -18,13 +18,13 @@
         <aside class="widget widget_sell-on-site">
             <p>
                 <i class="icon-store"></i>Continue Shopping?
-                <nuxt-link to="/store/shop">
+                <nuxt-link :to="localePath('/store/shop')">
                     <a> Click Here !</a>
                 </nuxt-link>
             </p>
         </aside>
         <!-- <aside class="widget widget_ads">
-            <nuxt-link to="/shop">
+            <nuxt-link :to="localePath('/shop')">
                 <a>
                     <img
                         src="~/static/img/collection/cctv.png"

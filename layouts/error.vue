@@ -9,7 +9,7 @@
                         It seems we can't find what you're looking for.
                         <br />
                         Go back to
-                        <a class="ps-highlight" href="/">Homepage</a>
+                        <a class="ps-highlight" :href="localePath('/')">Homepage</a>
                     </p>
                 </figure>
                 <figure v-else>
@@ -17,7 +17,7 @@
                         It seems we can't find what you're looking for.
                         <br />
                         Go back to
-                        <a class="ps-highlight" href="/">Homepage</a>
+                        <a class="ps-highlight" :href="localePath('/')">Homepage</a>
                     </p>
                 </figure>
             </div>

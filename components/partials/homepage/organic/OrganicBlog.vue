@@ -5,32 +5,32 @@
                 <h3>News</h3>
                 <ul class="ps-section__links">
                     <li>
-                        <nuxt-link to="/blog">
+                        <nuxt-link :to="localePath('/blog')">
                             News
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/blog">
+                        <nuxt-link :to="localePath('/blog')">
                             Review Products
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/blog">
+                        <nuxt-link :to="localePath('/blog')">
                             Tips & Tricks
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/blog">
+                        <nuxt-link :to="localePath('/blog')">
                             Promotions
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/blog">
+                        <nuxt-link :to="localePath('/blog')">
                             Videos
                         </nuxt-link>
                     </li>
                     <li>
-                        <nuxt-link to="/blog">
+                        <nuxt-link :to="localePath('/blog')">
                             See All
                         </nuxt-link>
                     </li>

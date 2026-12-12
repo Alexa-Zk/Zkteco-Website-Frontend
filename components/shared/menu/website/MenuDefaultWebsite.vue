@@ -10,7 +10,7 @@
                 :key="item.text"
             ></li>
             <li class="menu-item-has-dropdown" v-else :key="item.text">
-                <nuxt-link :to="item.url">
+                <nuxt-link :to="localePath(item.url)">
                     {{ item.text }}
                     <i :class="item.icon"></i>
                 </nuxt-link>
@@ -27,7 +27,7 @@
                 :key="item.text"
             ></li>
             <li class="menu-item-has-dropdown" v-else :key="item.text">
-                <nuxt-link :to="item.url">
+                <nuxt-link :to="localePath(item.url)">
                     {{ item.text }}
                     <i :class="item.icon"></i>
                 </nuxt-link>

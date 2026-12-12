@@ -2,7 +2,7 @@
     <div class="ps-product__desc">
         <p>
             Categories:
-            <nuxt-link to="/shop">
+            <nuxt-link :to="localePath('/shop')">
                 <strong> {{ product.categories[0].name }}</strong>
             </nuxt-link>
         </p>

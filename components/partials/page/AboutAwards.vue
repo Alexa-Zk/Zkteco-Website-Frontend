@@ -14,7 +14,7 @@
                     <div class="swiper-wrapper">
                         <div class="swiper-slide">
                             <div class="item">
-                                <nuxt-link to="/page/blank">
+                                <nuxt-link :to="localePath('/page/blank')">
                                     <a
                                         ><img
                                             src="/img/awards/1.png"
@@ -25,7 +25,7 @@
                         </div>
                         <div class="swiper-slide">
                             <div class="item">
-                                <nuxt-link to="/page/blank">
+                                <nuxt-link :to="localePath('/page/blank')">
                                     <a
                                         ><img
                                             src="/img/awards/2.png"
@@ -36,7 +36,7 @@
                         </div>
                         <div class="swiper-slide">
                             <div class="item">
-                                <nuxt-link to="/page/blank">
+                                <nuxt-link :to="localePath('/page/blank')">
                                     <a
                                         ><img
                                             src="/img/awards/3.png"
@@ -47,7 +47,7 @@
                         </div>
                         <div class="swiper-slide">
                             <div class="item">
-                                <nuxt-link to="/page/blank">
+                                <nuxt-link :to="localePath('/page/blank')">
                                     <a
                                         ><img
                                             src="/img/awards/4.png"
@@ -58,7 +58,7 @@
                         </div>
                         <div class="swiper-slide">
                             <div class="item">
-                                <nuxt-link to="/page/blank">
+                                <nuxt-link :to="localePath('/page/blank')">
                                     <a
                                         ><img
                                             src="/img/awards/5.png"

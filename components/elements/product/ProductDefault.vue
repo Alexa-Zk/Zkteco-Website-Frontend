@@ -34,7 +34,7 @@
             </ul>
         </div>
         <div class="ps-product__container">
-            <nuxt-link to="/shop" class="ps-product__vendor">
+            <nuxt-link :to="localePath('/shop')" class="ps-product__vendor">
                 {{ product.categories[0] ? product.categories[0].name: "" }}
             </nuxt-link>
             <div class="ps-product__content">
@@ -129,7 +129,7 @@ export default {
             this.getCartProduct(this.cartItems);
 
             if (argument) {
-                this.$router.push(`/store/product/${argument.id}/`);
+                this.$router.push(this.localePath(`/store/product/${argument.id}/`));
             } else {
                 this.$notify({
                     group: 'addCartSuccess',

@@ -9,7 +9,7 @@
             <p>
                 <i class="icon-credit-card"></i> Pay online or when receiving
                 goods with
-                <nuxt-link to="/store">
+                <nuxt-link :to="localePath('/store')">
                     Store!
                 </nuxt-link>
             </p>
@@ -17,13 +17,13 @@
         <aside class="widget widget_sell-on-site">
             <p>
                 <i class="icon-store"></i>Buy Products?
-                <nuxt-link to="/store">
+                <nuxt-link :to="localePath('/store')">
                     Click Here !
                 </nuxt-link>
             </p>
         </aside>
         <!-- <aside class="widget widget_ads">
-            <nuxt-link to="/store">
+            <nuxt-link :to="localePath('/store')">
                 
                     <img
                         src="~/static/img/collection/cctv.png"

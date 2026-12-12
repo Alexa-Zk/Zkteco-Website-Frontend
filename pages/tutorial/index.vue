@@ -49,7 +49,7 @@
                         {{ course.description }}
                     </p>
                     <div class="learn" @click.prevent="updateUserActivity(course.id)">
-                        <nuxt-link  :to="`/tutorial/${course.slug}/`">
+                        <nuxt-link  :to="localePath(`/tutorial/${course.slug}/`)">
                             {{ isUserActive ? 'Continue Learning' : 'Start Learning' }}
                         </nuxt-link>
                     </div>
@@ -94,7 +94,7 @@ export default {
 
         console.log('user', user);
         if (!user) {
-            this.$router.push('/auth/tutorial-login');
+            this.$router.push(this.localePath('/auth/tutorial-login'));
         }
 
 

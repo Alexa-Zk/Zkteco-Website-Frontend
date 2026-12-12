@@ -16,7 +16,7 @@
                         </figure>
                     </div>
                 </div>
-                <nuxt-link to="/shop">
+                <nuxt-link :to="localePath('/shop')">
                     <a>View all</a>
                 </nuxt-link>
             </div>

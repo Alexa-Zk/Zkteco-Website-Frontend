@@ -54,13 +54,13 @@
             </h4>
             <ul class="ps-list--link">
                 <li>
-                    <a href="/store/page/contact-us">Help Center</a>
+                    <a :href="localePath('/store/page/contact-us')">Help Center</a>
                 </li>
                 <li>
-                    <a href="/support/product-warranty">Warranty</a>
+                    <a :href="localePath('/support/product-warranty')">Warranty</a>
                 </li>
                 <li>
-                    <a href="/store/page/faqs">FAQs</a>
+                    <a :href="localePath('/store/page/faqs')">FAQs</a>
                 </li>
             </ul>
         </aside>
@@ -70,19 +70,19 @@
             </h4>
             <ul class="ps-list--link">
                 <li>
-                    <a href="/about-us">About Us</a>
+                    <a :href="localePath('/about-us')">About Us</a>
                 </li>
                 <li>
-                    <a href="/support/product-warranty">Privacy Policy</a>
+                    <a :href="localePath('/support/product-warranty')">Privacy Policy</a>
                 </li>
                 <li>
-                    <a href="/support/product-warranty">Terms and Conditions</a>
+                    <a :href="localePath('/support/product-warranty')">Terms and Conditions</a>
                 </li>
                 <li>
-                    <a href="/contact">Contact</a>
+                    <a :href="localePath('/contact')">Contact</a>
                 </li>
                 <li>
-                    <a href="/careers">Careers</a>
+                    <a :href="localePath('/careers')">Careers</a>
                 </li>
             </ul>
         </aside>
@@ -92,13 +92,13 @@
             </h4>
             <ul class="ps-list--link">
                 <li>
-                    <a href="/store/account/checkout">Checkout</a>
+                    <a :href="localePath('/store/account/checkout')">Checkout</a>
                 </li>
                 <li>
-                    <a href="/store/account/user-information">My account</a>
+                    <a :href="localePath('/store/account/user-information')">My account</a>
                 </li>
                 <li>
-                    <a href="/store/account/recent-viewed-product">My orders</a>
+                    <a :href="localePath('/store/account/recent-viewed-product')">My orders</a>
                 </li>
             </ul>
         </aside>
