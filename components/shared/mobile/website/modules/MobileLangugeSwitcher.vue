@@ -30,6 +30,8 @@
 </template>
 
 <script>
+import { preloadFrenchLocale } from '../../../../../utils/preloadFrenchLocale';
+
 export default {
     name: 'MobileLangugeSwitcher',
     computed: {
@@ -60,9 +62,26 @@ export default {
             ]
         };
     },
+    mounted() {
+        if (this.currentLocale !== 'en') {
+            return;
+        }
+
+        const preload = () => preloadFrenchLocale().catch(() => {});
+        if (typeof window.requestIdleCallback === 'function') {
+            window.requestIdleCallback(preload, { timeout: 2000 });
+        } else {
+            window.setTimeout(preload, 1000);
+        }
+    },
     methods: {
         handleSwitchLanguage(locale) {
-            this.$router.push(this.switchLocalePath(locale));
+            if (locale !== this.currentLocale) {
+                if (typeof document !== 'undefined') {
+                    document.cookie = `googtrans=/en/${locale};path=/`;
+                }
+                this.$router.push(this.switchLocalePath(locale));
+            }
         }
     }
 };

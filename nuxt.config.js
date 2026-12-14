@@ -72,6 +72,26 @@ export default {
                     content:
                         'ZKTeco is a globally-renowned provider of security, access control and time management solutions. ZKTeco focus on Biometrics of fingerprint, face recognition, ..'
                 }
+            ],
+            link: [
+                {
+                    hid: 'translate-google-preconnect',
+                    rel: 'preconnect',
+                    href: 'https://translate.google.com',
+                    crossorigin: 'anonymous'
+                },
+                {
+                    hid: 'translate-google-script-preload',
+                    rel: 'preload',
+                    as: 'script',
+                    href: 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit'
+                },
+                {
+                    hid: 'translate-google-api-preconnect',
+                    rel: 'preconnect',
+                    href: 'https://translate.googleapis.com',
+                    crossorigin: 'anonymous'
+                }
             ]
 
         };
